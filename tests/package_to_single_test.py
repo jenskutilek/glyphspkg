@@ -15,7 +15,7 @@ def get_tmp_path():
     return Path(__file__).parent / "data" / "tmp"
 
 
-class PackageToSingleText(unittest.TestCase):
+class PackageToSingleTest(unittest.TestCase):
     def test_same_dir(self):
         package_to_single(get_package_path(JETBRAINS_PKG))
         out_file = get_package_path(JETBRAINS_PKG).with_suffix(".glyphs")
