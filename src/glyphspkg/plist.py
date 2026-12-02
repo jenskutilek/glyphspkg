@@ -23,6 +23,9 @@ def save_to_plist_path(obj: dict[Any, Any] | list[Any], plist_path: "Path") -> N
             indent=0,
             single_line_tuples=True,
             escape_newlines=False,
+            # single_line_empty_objects=True,
+            # binary_spaces=False,
+            # sort_keys=True,
         )
 
 
