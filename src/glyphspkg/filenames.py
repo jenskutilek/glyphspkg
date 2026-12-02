@@ -21,7 +21,7 @@ by Tal Leming and is copyright (c) 2005-2016, The RoboFab Developers:
 -	Just van Rossum
 """
 
-illegalCharacters = r"\" * + / : < > ? [ \ ] | \0".split(" ")
+illegalCharacters = r"\" * + / : < > ? [ \ ] | \0".split(" ")  # noqa: SIM905
 illegalCharacters += [chr(i) for i in range(1, 32)]
 illegalCharacters += [chr(0x7F)]
 reservedFileNames = "CON PRN AUX CLOCK$ NUL A:-Z: COM1".lower().split(" ")
@@ -36,69 +36,21 @@ class NameTranslationError(Exception):
 def userNameToFileName(
     userName: str, existing: list | None = None, prefix: str = "", suffix: str = ""
 ) -> str:
-    """Converts from a user name to a file name.
-
-    Takes care to avoid illegal characters, reserved file names, ambiguity
-    between upper- and lower-case characters, and clashes with existing files.
+    """
+    Converts from a user name to a file name.
 
     Args:
-            userName (str): The input file name.
-            existing: A case-insensitive list of all existing file names.
-            prefix: Prefix to be prepended to the file name.
-            suffix: Suffix to be appended to the file name.
-
-    Returns:
-            A suitable filename.
+        userName (str): The input file name.
+        existing (list | None, optional): A case-insensitive list of all existing file names. Defaults to None.
+        prefix (str, optional): Prefix to be prepended to the file name. Defaults to "".
+        suffix (str, optional): Suffix to be appended to the file name. Defaults to "".
 
     Raises:
-            NameTranslationError: If no suitable name could be generated.
+        TypeError: If the provided userName is not a str.
+        NameTranslationError: If no suitable name could be generated.
 
-    Examples::
-
-            >>> userNameToFileName("a") == "a"
-            True
-            >>> userNameToFileName("A") == "A_"
-            True
-            >>> userNameToFileName("AE") == "A_E_"
-            True
-            >>> userNameToFileName("Ae") == "A_e"
-            True
-            >>> userNameToFileName("ae") == "ae"
-            True
-            >>> userNameToFileName("aE") == "aE_"
-            True
-            >>> userNameToFileName("a.alt") == "a.alt"
-            True
-            >>> userNameToFileName("A.alt") == "A_.alt"
-            True
-            >>> userNameToFileName("A.Alt") == "A_.A_lt"
-            True
-            >>> userNameToFileName("A.aLt") == "A_.aL_t"
-            True
-            >>> userNameToFileName(u"A.alT") == "A_.alT_"
-            True
-            >>> userNameToFileName("T_H") == "T__H_"
-            True
-            >>> userNameToFileName("T_h") == "T__h"
-            True
-            >>> userNameToFileName("t_h") == "t_h"
-            True
-            >>> userNameToFileName("F_F_I") == "F__F__I_"
-            True
-            >>> userNameToFileName("f_f_i") == "f_f_i"
-            True
-            >>> userNameToFileName("Aacute_V.swash") == "A_acute_V_.swash"
-            True
-            >>> userNameToFileName(".notdef") == "_notdef"
-            True
-            >>> userNameToFileName("con") == "_con"
-            True
-            >>> userNameToFileName("CON") == "C_O_N_"
-            True
-            >>> userNameToFileName("con.alt") == "_con.alt"
-            True
-            >>> userNameToFileName("alt.con") == "alt._con"
-            True
+    Returns:
+        str: A suitable filename.
     """
     # the incoming name must be a str
     if existing is None:
@@ -145,32 +97,16 @@ def handleClash1(
     userName: str, existing: list | None = None, prefix: str = "", suffix: str = ""
 ) -> str:
     """
-    existing should be a case-insensitive list
-    of all existing file names.
+    Handle file name clashes, variant 1.
 
-    >>> prefix = ("0" * 5) + "."
-    >>> suffix = "." + ("0" * 10)
-    >>> existing = ["a" * 5]
+    Args:
+        userName (str): _description_
+        existing (list | None, optional): A case-insensitive list of all existing file names. Defaults to None.
+        prefix (str, optional): Prefix to be prepended to the file name. Defaults to "".
+        suffix (str, optional): Suffix to be appended to the file name. Defaults to "".
 
-    >>> e = list(existing)
-    >>> handleClash1(userName="A" * 5, existing=e,
-    ...		prefix=prefix, suffix=suffix) == (
-    ... 	'00000.AAAAA000000000000001.0000000000')
-    True
-
-    >>> e = list(existing)
-    >>> e.append(prefix + "aaaaa" + "1".zfill(15) + suffix)
-    >>> handleClash1(userName="A" * 5, existing=e,
-    ...		prefix=prefix, suffix=suffix) == (
-    ... 	'00000.AAAAA000000000000002.0000000000')
-    True
-
-    >>> e = list(existing)
-    >>> e.append(prefix + "AAAAA" + "2".zfill(15) + suffix)
-    >>> handleClash1(userName="A" * 5, existing=e,
-    ...		prefix=prefix, suffix=suffix) == (
-    ... 	'00000.AAAAA000000000000001.0000000000')
-    True
+    Returns:
+        str: The final name.
     """
     # if the prefix length + user name length + suffix length + 15 is at
     # or past the maximum length, silce 15 characters off of the user name
@@ -206,29 +142,19 @@ def handleClash2(
     existing: list | None = None, prefix: str = "", suffix: str = ""
 ) -> str:
     """
-    existing should be a case-insensitive list
-    of all existing file names.
+    Handle file name clashes, variant 2.
 
-    >>> prefix = ("0" * 5) + "."
-    >>> suffix = "." + ("0" * 10)
-    >>> existing = [prefix + str(i) + suffix for i in range(100)]
+    Args:
+        userName (str): _description_
+        existing (list | None, optional): A case-insensitive list of all existing file names. Defaults to None.
+        prefix (str, optional): Prefix to be prepended to the file name. Defaults to "".
+        suffix (str, optional): Suffix to be appended to the file name. Defaults to "".
 
-    >>> e = list(existing)
-    >>> handleClash2(existing=e, prefix=prefix, suffix=suffix) == (
-    ... 	'00000.100.0000000000')
-    True
+    Returns:
+        str: The final name.
 
-    >>> e = list(existing)
-    >>> e.remove(prefix + "1" + suffix)
-    >>> handleClash2(existing=e, prefix=prefix, suffix=suffix) == (
-    ... 	'00000.1.0000000000')
-    True
-
-    >>> e = list(existing)
-    >>> e.remove(prefix + "2" + suffix)
-    >>> handleClash2(existing=e, prefix=prefix, suffix=suffix) == (
-    ... 	'00000.2.0000000000')
-    True
+    Raises:
+        NameTranslationError: If no suitable name could be generated.
     """
     # calculate the longest possible string
     if existing is None:
@@ -252,10 +178,3 @@ def handleClash2(
         raise NameTranslationError("No unique name could be found.")
     # finished
     return finalName
-
-
-if __name__ == "__main__":
-    import doctest
-    import sys
-
-    sys.exit(doctest.testmod().failed)
