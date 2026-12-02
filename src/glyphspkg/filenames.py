@@ -21,6 +21,8 @@ by Tal Leming and is copyright (c) 2005-2016, The RoboFab Developers:
 -	Just van Rossum
 """
 
+from typing import TYPE_CHECKING
+
 illegalCharacters = r"\" * + / : < > ? [ \ ] | \0".split(" ")  # noqa: SIM905
 illegalCharacters += [chr(i) for i in range(1, 32)]
 illegalCharacters += [chr(0x7F)]
@@ -28,20 +30,26 @@ reservedFileNames = "CON PRN AUX CLOCK$ NUL A:-Z: COM1".lower().split(" ")
 reservedFileNames += "LPT1 LPT2 LPT3 COM2 COM3 COM4".lower().split(" ")
 maxFileNameLength = 255
 
+if TYPE_CHECKING:
+    from collections.abc import Collection
+
 
 class NameTranslationError(Exception):
     pass
 
 
 def userNameToFileName(
-    userName: str, existing: list | None = None, prefix: str = "", suffix: str = ""
+    userName: str,
+    existing: "Collection[str] | None" = None,
+    prefix: str = "",
+    suffix: str = "",
 ) -> str:
     """
     Converts from a user name to a file name.
 
     Args:
         userName (str): The input file name.
-        existing (list | None, optional): A case-insensitive list of all existing file names. Defaults to None.
+        existing (Collection[str] | None, optional): A case-insensitive list of all existing file names. Defaults to None.
         prefix (str, optional): Prefix to be prepended to the file name. Defaults to "".
         suffix (str, optional): Suffix to be appended to the file name. Defaults to "".
 
@@ -54,7 +62,7 @@ def userNameToFileName(
     """
     # the incoming name must be a str
     if existing is None:
-        existing = []
+        existing = set()
     if not isinstance(userName, str):
         raise TypeError("The value for userName must be a string.")
     # establish the prefix and suffix lengths
@@ -94,14 +102,17 @@ def userNameToFileName(
 
 
 def handleClash1(
-    userName: str, existing: list | None = None, prefix: str = "", suffix: str = ""
+    userName: str,
+    existing: "Collection[str] | None" = None,
+    prefix: str = "",
+    suffix: str = "",
 ) -> str:
     """
     Handle file name clashes, variant 1.
 
     Args:
         userName (str): _description_
-        existing (list | None, optional): A case-insensitive list of all existing file names. Defaults to None.
+        existing (Collection[str] | None, optional): A case-insensitive list of all existing file names. Defaults to None.
         prefix (str, optional): Prefix to be prepended to the file name. Defaults to "".
         suffix (str, optional): Suffix to be appended to the file name. Defaults to "".
 
@@ -111,7 +122,7 @@ def handleClash1(
     # if the prefix length + user name length + suffix length + 15 is at
     # or past the maximum length, silce 15 characters off of the user name
     if existing is None:
-        existing = []
+        existing = set()
     prefixLength = len(prefix)
     suffixLength = len(suffix)
     if prefixLength + len(userName) + suffixLength + 15 > maxFileNameLength:
@@ -139,14 +150,13 @@ def handleClash1(
 
 
 def handleClash2(
-    existing: list | None = None, prefix: str = "", suffix: str = ""
+    existing: "Collection[str] | None" = None, prefix: str = "", suffix: str = ""
 ) -> str:
     """
     Handle file name clashes, variant 2.
 
     Args:
-        userName (str): _description_
-        existing (list | None, optional): A case-insensitive list of all existing file names. Defaults to None.
+        existing (Collection[str] | None, optional): A case-insensitive list of all existing file names. Defaults to None.
         prefix (str, optional): Prefix to be prepended to the file name. Defaults to "".
         suffix (str, optional): Suffix to be appended to the file name. Defaults to "".
 
