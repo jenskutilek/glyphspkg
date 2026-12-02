@@ -58,6 +58,18 @@ def package_to_single(input_path: "Path", output_path: "Path | None" = None) -> 
         # Why the different key casing?
         glyphs_file["DisplayStrings"] = uistate["displayStrings"]
 
+    if glyphs_file.get(".formatVersion") == 4:
+        logger.info("Processing Glyphs 4 file format extensions...")
+        for key in ("classes", "featurePrefixes", "features"):
+            for ot_class in glyphs_file.get(key, []):
+                if "file" in ot_class:
+                    class_file_name = ot_class["file"]
+                    class_file_path = input_path / "features" / class_file_name
+                    with open(class_file_path, "r", encoding="utf-8") as f:
+                        class_content = f.read()
+                    ot_class["code"] = class_content
+                    del ot_class["file"]
+
     logger.info(f"Saving: {output_file_path}")
     save_to_plist_path(glyphs_file, output_file_path)
     return output_file_path
