@@ -4,9 +4,11 @@ from pathlib import Path
 from glyphspkg.package_to_single import package_to_single
 from glyphspkg.paths import rmdir
 
+JETBRAINS_PKG = "JetBrainsMono-Italic.glyphspackage"
 
-def get_mono_path():
-    return Path(__file__).parent / "data" / "JetBrainsMono-Italic.glyphspackage"
+
+def get_package_path(file_name):
+    return Path(__file__).parent / "data" / file_name
 
 
 def get_tmp_path():
@@ -15,8 +17,8 @@ def get_tmp_path():
 
 class PackageToSingleText(unittest.TestCase):
     def test_same_dir(self):
-        package_to_single(get_mono_path())
-        out_file = get_mono_path().with_suffix(".glyphs")
+        package_to_single(get_package_path(JETBRAINS_PKG))
+        out_file = get_package_path(JETBRAINS_PKG).with_suffix(".glyphs")
         assert out_file.is_file()
         # TODO: Check against original file?
         out_file.unlink()
@@ -24,7 +26,7 @@ class PackageToSingleText(unittest.TestCase):
     def test_with_output_dir(self):
         out_dir = get_tmp_path()
         out_dir.mkdir(exist_ok=True)
-        package_to_single(get_mono_path(), out_dir)
+        package_to_single(get_package_path(JETBRAINS_PKG), out_dir)
         out_file = out_dir / "JetBrainsMono-Italic.glyphs"
         assert out_file.is_file()
 
@@ -32,7 +34,7 @@ class PackageToSingleText(unittest.TestCase):
         out_dir = get_tmp_path()
         out_dir.mkdir(exist_ok=True)
         out_file = out_dir / "custom.glyphs"
-        package_to_single(get_mono_path(), out_file)
+        package_to_single(get_package_path(JETBRAINS_PKG), out_file)
         assert out_file.is_file()
 
     @classmethod
