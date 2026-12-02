@@ -1,10 +1,63 @@
-[tool.black]
-target-version = ["py38"]
+[project]
+name = "glyphspkg"
+version = "0.2.1"
+description = "Converter from .glyphspackage to .glyphs files and vice versa."
+keywords = ["fonttools", "glyphsLib"]
 
-[tool.setuptools_scm]
-write_to = "Lib/glyphspkg/_version.py"
-version_scheme = "post-release"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+
+authors = [{ name = "Jens Kutílek", email = "webmail@kutilek.de" }]
+classifiers = [
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
+]
+
+requires-python = ">=3.11"
+dependencies = [
+  "openstep-plist >= 0.5.2, < 0.6.0",
+]
+
+[project.urls]
+"Bug Tracker" = "https://github.com/jenskutilek/glyphspkg/issues"
+"Changelog" = "https://github.com/jenskutilek/glyphspkg/blob/main/CHANGELOG.md"
+"Documentation" = "https://github.com/jenskutilek/glyphspkg"
+"Homepage" = "https://github.com/jenskutilek/glyphspkg"
+
+[project.scripts]
+glyphspkg = "glyphspkg.cmdline:main"
+
+[dependency-groups]
+dev = [
+  "mypy >= 2.4.1",
+  "ruff >= 0.17.6",
+]
+test = [
+  "pytest-cov >= 7.1.0",
+  "pytest >= 9.2.0",
+  "tox-gh >= 1.9.4",
+  "tox-uv >= 1.37.10",
+  "tox >= 4.67.19",
+  { include-group = "dev" },
+]
 
 [build-system]
-requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.4"]
-build-backend = "setuptools.build_meta"
+requires = ["uv_build>=0.13.12,<0.14"]
+build-backend = "uv_build"
+
+[tool.coverage.paths]
+source = ["src", ".tox/py*/**/site-packages"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["glyphspkg"]
+
+# [tool.uv.build-backend]
+# module-name = "glyphspkg"
+# module-root = "src"
