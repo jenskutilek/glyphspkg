@@ -1,8 +1,6 @@
 import unittest
 from pathlib import Path
 
-import pytest
-
 from glyphspkg.package_to_single import package_to_single
 from glyphspkg.paths import rmdir
 

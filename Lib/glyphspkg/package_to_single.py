@@ -1,18 +1,20 @@
 import logging
-from pathlib import Path
-from typing import Any, Dict, List, Optional, Union
+from typing import TYPE_CHECKING, Any
 
 from glyphspkg.filenames import userNameToFileName
 from glyphspkg.paths import build_output_file_path
 from glyphspkg.plist import parse_plist_from_path, save_to_plist_path
 
+if TYPE_CHECKING:
+    from pathlib import Path
+
 logger = logging.getLogger(__name__)
 
 
-def package_to_single(input_path: Path, output_path: Optional[Path] = None) -> Path:
+def package_to_single(input_path: "Path", output_path: "Path | None" = None) -> "Path":
     # The main dict
     glyphs_file = convert_fontinfo(input_path)
-    if isinstance(glyphs_file, List):
+    if isinstance(glyphs_file, list):
         logger.error(
             "Parse error. The fontinfo file should parse as a dict, not list: "
             f"{input_path}"
@@ -41,7 +43,7 @@ def package_to_single(input_path: Path, output_path: Optional[Path] = None) -> P
 
     # UIState, current display strings
     uistate = convert_uistate(input_path)
-    if isinstance(uistate, List):
+    if isinstance(uistate, list):
         logger.error(
             "Parse error. The uistate file should parse as a dict, not list: "
             f"{input_path}"
@@ -62,15 +64,15 @@ def package_to_single(input_path: Path, output_path: Optional[Path] = None) -> P
     return output_file_path
 
 
-def convert_fontinfo(input_path: Path) -> Union[Dict[Any, Any], List[Any]]:
+def convert_fontinfo(input_path: "Path") -> dict[Any, Any] | list[Any]:
     return parse_plist_from_path(input_path / "fontinfo.plist")
 
 
-def convert_order(input_path: Path) -> Union[Dict[Any, Any], List[Any]]:
+def convert_order(input_path: "Path") -> dict[Any, Any] | list[Any]:
     return parse_plist_from_path(input_path / "order.plist")
 
 
-def convert_uistate(input_path: Path) -> Union[Dict[Any, Any], List[Any]]:
+def convert_uistate(input_path: "Path") -> dict[Any, Any] | list[Any]:
     uistate_path = input_path / "UIState.plist"
     if not uistate_path.is_file():
         return {}

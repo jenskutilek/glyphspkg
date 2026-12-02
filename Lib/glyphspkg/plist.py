@@ -1,20 +1,21 @@
-import codecs
-from pathlib import Path
-from typing import Any, Dict, List, Union
+from typing import TYPE_CHECKING, Any
 
 import openstep_plist
 
+if TYPE_CHECKING:
+    from pathlib import Path
+
 
 def parse_plist_from_path(
-    plist_path: Path,
-) -> Union[Dict[Any, Any], List[Any]]:
-    with codecs.open(str(plist_path), "rb", "utf-8") as f:
+    plist_path: "Path",
+) -> dict[Any, Any] | list[Any]:
+    with open(plist_path, "rb", encoding="utf-8") as f:
         d = f.read()
     return parse(d)
 
 
-def save_to_plist_path(obj: Union[Dict[Any, Any], List[Any]], plist_path: Path) -> None:
-    with codecs.open(str(plist_path), "wb", "utf-8") as f:
+def save_to_plist_path(obj: dict[Any, Any] | list[Any], plist_path: "Path") -> None:
+    with open(plist_path, "wb", encoding="utf-8") as f:
         openstep_plist.dump(
             obj,
             f,
@@ -30,12 +31,10 @@ def save_to_plist_path(obj: Union[Dict[Any, Any], List[Any]], plist_path: Path) 
 # Licensed under Apache-2.0
 
 
-def parse(d: str) -> Union[Dict[Any, Any], List[Any]]:
+def parse(d: str) -> dict[Any, Any] | list[Any]:
     try:
         d = _fl7_format_clean(d)
-        result: Union[Dict[Any, Any], List[Any]] = openstep_plist.loads(
-            d, use_numbers=True
-        )
+        result: dict[Any, Any] | list[Any] = openstep_plist.loads(d, use_numbers=True)
     except openstep_plist.parser.ParseError as e:
         raise ValueError("Failed to parse file") from e
     return result

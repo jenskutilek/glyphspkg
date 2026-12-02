@@ -1,15 +1,17 @@
 import logging
-from pathlib import Path
-from typing import Any, Dict, List, Optional, Union
+from typing import TYPE_CHECKING, Any
 
 from glyphspkg.filenames import userNameToFileName
 from glyphspkg.paths import build_output_file_path, rmdir
 from glyphspkg.plist import parse_plist_from_path, save_to_plist_path
 
+if TYPE_CHECKING:
+    from pathlib import Path
+
 logger = logging.getLogger(__name__)
 
 
-def single_to_package(input_path: Path, output_path: Optional[Path] = None) -> Path:
+def single_to_package(input_path: "Path", output_path: "Path | None" = None) -> "Path":
     output_file_path = build_output_file_path(input_path, output_path, ".glyphspackage")
     if input_path == output_file_path:
         logger.error(f"Saving would overwrite the input file {input_path}")
@@ -17,7 +19,7 @@ def single_to_package(input_path: Path, output_path: Optional[Path] = None) -> P
 
     # The main dict
     glyphs_file = parse_plist_from_path(input_path)
-    if isinstance(glyphs_file, List):
+    if isinstance(glyphs_file, list):
         logger.error(
             f"Parse error. The file should parse as a dict, not list: {input_path}"
         )
@@ -55,15 +57,15 @@ def single_to_package(input_path: Path, output_path: Optional[Path] = None) -> P
 
 
 def convert_fontinfo(
-    fontinfo: Union[Dict[Any, Any], List[Any]],
-    output_path: Path,
+    fontinfo: dict[Any, Any] | list[Any],
+    output_path: "Path",
 ) -> None:
     save_to_plist_path(fontinfo, output_path / "fontinfo.plist")
 
 
 def convert_glyphs(
-    glyphs: Union[Dict[Any, Any], List[Any]],
-    output_path: Path,
+    glyphs: dict[Any, Any] | list[Any],
+    output_path: "Path",
 ) -> None:
     order = []
     for glyph in glyphs:
@@ -76,14 +78,14 @@ def convert_glyphs(
 
 
 def convert_order(
-    order: Union[Dict[Any, Any], List[Any]],
-    output_path: Path,
+    order: dict[Any, Any] | list[Any],
+    output_path: "Path",
 ) -> None:
     save_to_plist_path(order, output_path / "order.plist")
 
 
 def convert_uistate(
-    uistate: Union[Dict[Any, Any], List[Any]],
-    output_path: Path,
+    uistate: dict[Any, Any] | list[Any],
+    output_path: "Path",
 ) -> None:
     save_to_plist_path(uistate, output_path / "UIState.plist")

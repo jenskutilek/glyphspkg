@@ -21,9 +21,6 @@ by Tal Leming and is copyright (c) 2005-2016, The RoboFab Developers:
 -	Just van Rossum
 """
 
-
-from typing import Optional
-
 illegalCharacters = r"\" * + / : < > ? [ \ ] | \0".split(" ")
 illegalCharacters += [chr(i) for i in range(1, 32)]
 illegalCharacters += [chr(0x7F)]
@@ -37,7 +34,7 @@ class NameTranslationError(Exception):
 
 
 def userNameToFileName(
-    userName: str, existing: list = [], prefix: str = "", suffix: str = ""
+    userName: str, existing: list | None = None, prefix: str = "", suffix: str = ""
 ) -> str:
     """Converts from a user name to a file name.
 
@@ -104,8 +101,10 @@ def userNameToFileName(
             True
     """
     # the incoming name must be a str
+    if existing is None:
+        existing = []
     if not isinstance(userName, str):
-        raise ValueError("The value for userName must be a string.")
+        raise TypeError("The value for userName must be a string.")
     # establish the prefix and suffix lengths
     prefixLength = len(prefix)
     suffixLength = len(suffix)
@@ -143,7 +142,7 @@ def userNameToFileName(
 
 
 def handleClash1(
-    userName: str, existing: list = [], prefix: str = "", suffix: str = ""
+    userName: str, existing: list | None = None, prefix: str = "", suffix: str = ""
 ) -> str:
     """
     existing should be a case-insensitive list
@@ -175,13 +174,15 @@ def handleClash1(
     """
     # if the prefix length + user name length + suffix length + 15 is at
     # or past the maximum length, silce 15 characters off of the user name
+    if existing is None:
+        existing = []
     prefixLength = len(prefix)
     suffixLength = len(suffix)
     if prefixLength + len(userName) + suffixLength + 15 > maxFileNameLength:
         l = prefixLength + len(userName) + suffixLength + 15
         sliceLength = maxFileNameLength - l
         userName = userName[:sliceLength]
-    finalName: Optional[str] = None
+    finalName: str | None = None
     # try to add numbers to create a unique name
     counter = 1
     while finalName is None:
@@ -201,7 +202,9 @@ def handleClash1(
     return finalName
 
 
-def handleClash2(existing: list = [], prefix: str = "", suffix: str = "") -> str:
+def handleClash2(
+    existing: list | None = None, prefix: str = "", suffix: str = ""
+) -> str:
     """
     existing should be a case-insensitive list
     of all existing file names.
@@ -228,10 +231,12 @@ def handleClash2(existing: list = [], prefix: str = "", suffix: str = "") -> str
     True
     """
     # calculate the longest possible string
+    if existing is None:
+        existing = []
     maxLength = maxFileNameLength - len(prefix) - len(suffix)
     maxValue = int("9" * maxLength)
     # try to find a number
-    finalName: Optional[str] = None
+    finalName: str | None = None
     counter = 1
     while finalName is None:
         fullName = prefix + str(counter) + suffix
