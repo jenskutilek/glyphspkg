@@ -1,0 +1,1007 @@
+{
+.appVersion = "4206";
+.formatVersion = 4;
+axes = (
+{
+name = Weight;
+tag = wght;
+},
+);
+classes = (
+{
+automatic = 1;
+file = "@Uppercase.fea";
+name = Uppercase;
+},
+{
+file = "@Digit.fea";
+name = Digit;
+},
+{
+file = "@DigitHex.fea";
+name = DigitHex;
+},
+);
+customParameters = (
+{
+name = fsType;
+value = (
+);
+},
+{
+name = panose;
+value = (
+2,
+0,
+0,
+9,
+0,
+0,
+0,
+0,
+0,
+0,
+);
+},
+{
+name = "Family Alignment Zones";
+value = (
+{
+pos = 830;
+size = 10;
+},
+{
+pos = 730;
+size = 10;
+},
+{
+pos = 550;
+size = 10;
+},
+{
+pos = 0;
+size = -10;
+},
+{
+pos = -110;
+size = -10;
+},
+{
+pos = -180;
+size = -10;
+},
+);
+},
+{
+name = isFixedPitch;
+value = 1;
+},
+{
+name = "Use Typo Metrics";
+value = 1;
+},
+{
+name = "Enforce Compatibility Check";
+value = 1;
+},
+{
+name = "Write lastChange";
+value = 0;
+},
+{
+name = "Use Line Breaks";
+value = 1;
+},
+);
+date = "2021-06-24 10:39:02 +0000";
+featurePrefixes = (
+{
+automatic = 1;
+file = _Languagesystems.fea;
+name = Languagesystems;
+},
+);
+features = (
+{
+automatic = 1;
+file = aalt.fea;
+tag = aalt;
+},
+{
+file = calt.fea;
+tag = calt;
+},
+{
+automatic = 1;
+file = ccmp.fea;
+tag = ccmp;
+},
+{
+file = locl.fea;
+tag = locl;
+},
+{
+automatic = 1;
+file = subs.fea;
+tag = subs;
+},
+{
+automatic = 1;
+file = sinf.fea;
+tag = sinf;
+},
+{
+automatic = 1;
+file = sups.fea;
+tag = sups;
+},
+{
+automatic = 1;
+file = frac.fea;
+tag = frac;
+},
+{
+automatic = 1;
+file = ordn.fea;
+tag = ordn;
+},
+{
+automatic = 1;
+file = case.fea;
+tag = case;
+},
+{
+automatic = 1;
+file = zero.fea;
+tag = zero;
+},
+);
+fontMaster = (
+{
+axesValues = (
+100,
+);
+customParameters = (
+{
+name = winAscent;
+value = 1020;
+},
+{
+name = winDescent;
+value = 300;
+},
+{
+name = hheaAscender;
+value = 1020;
+},
+{
+name = hheaDescender;
+value = -300;
+},
+{
+name = typoAscender;
+value = 1020;
+},
+{
+name = typoDescender;
+value = -300;
+},
+{
+name = hheaLineGap;
+value = 0;
+},
+{
+name = typoLineGap;
+value = 0;
+},
+{
+name = strikeoutPosition;
+value = 320;
+},
+{
+name = "Master Icon Glyph Name";
+value = T;
+},
+{
+name = underlinePosition;
+value = -155;
+},
+{
+name = underlineThickness;
+value = 50;
+},
+{
+name = "Alignment Zones";
+value = (
+{
+pos = 830;
+size = 10;
+},
+{
+pos = -110;
+size = -10;
+},
+{
+pos = -180;
+size = -10;
+},
+);
+},
+);
+iconName = Light;
+id = "EDF5EB54-295C-4C90-9A2F-67CD82979CFF";
+metricValues = (
+{
+over = 10;
+pos = 730;
+},
+{
+over = 10;
+pos = 730;
+},
+{
+over = 10;
+pos = 550;
+},
+{
+over = -10;
+},
+{
+pos = -270;
+},
+{
+pos = 9;
+},
+);
+name = Thin;
+stemValues = (
+45,
+50,
+0,
+0,
+);
+userData = {
+GSCornerRadius = 15;
+de.kutilek.MasterGrid.type = units;
+de.kutilek.MasterGrid.value = (10,10);
+};
+},
+{
+axesValues = (
+400,
+);
+customParameters = (
+{
+name = winAscent;
+value = 1020;
+},
+{
+name = winDescent;
+value = 300;
+},
+{
+name = hheaAscender;
+value = 1020;
+},
+{
+name = hheaDescender;
+value = -300;
+},
+{
+name = typoAscender;
+value = 1020;
+},
+{
+name = typoDescender;
+value = -300;
+},
+{
+name = hheaLineGap;
+value = 0;
+},
+{
+name = typoLineGap;
+value = 0;
+},
+{
+name = strikeoutPosition;
+value = 320;
+},
+{
+name = "Master Icon Glyph Name";
+value = R;
+},
+{
+name = underlinePosition;
+value = -155;
+},
+{
+name = underlineThickness;
+value = 50;
+},
+{
+name = "Alignment Zones";
+value = (
+{
+pos = 830;
+size = 10;
+},
+{
+pos = -110;
+size = -10;
+},
+{
+pos = -180;
+size = -10;
+},
+);
+},
+);
+id = "CCC0BD40-BA8C-414E-B576-CF0B94E6C996";
+metricValues = (
+{
+over = 10;
+pos = 730;
+},
+{
+over = 10;
+pos = 730;
+},
+{
+over = 10;
+pos = 550;
+},
+{
+over = -10;
+},
+{
+pos = -270;
+},
+{
+pos = 9;
+},
+);
+name = Italic;
+stemValues = (
+82,
+90,
+60,
+60,
+);
+},
+{
+axesValues = (
+800,
+);
+customParameters = (
+{
+name = winAscent;
+value = 1020;
+},
+{
+name = winDescent;
+value = 300;
+},
+{
+name = hheaAscender;
+value = 1020;
+},
+{
+name = hheaDescender;
+value = -300;
+},
+{
+name = typoAscender;
+value = 1020;
+},
+{
+name = typoDescender;
+value = -300;
+},
+{
+name = hheaLineGap;
+value = 0;
+},
+{
+name = typoLineGap;
+value = 0;
+},
+{
+name = strikeoutPosition;
+value = 320;
+},
+{
+name = "Master Icon Glyph Name";
+value = B;
+},
+{
+name = underlinePosition;
+value = -155;
+},
+{
+name = underlineThickness;
+value = 50;
+},
+{
+name = "Alignment Zones";
+value = (
+{
+pos = 830;
+size = 10;
+},
+{
+pos = -110;
+size = -10;
+},
+{
+pos = -180;
+size = -10;
+},
+);
+},
+);
+iconName = Bold;
+id = "9ADF6715-3D0F-493D-8567-18A6FBCFC567";
+metricValues = (
+{
+over = 10;
+pos = 730;
+},
+{
+over = 10;
+pos = 730;
+},
+{
+over = 10;
+pos = 550;
+},
+{
+over = -10;
+},
+{
+pos = -270;
+},
+{
+pos = 9;
+},
+);
+name = ExtraBold;
+stemValues = (
+140,
+150,
+0,
+120,
+);
+userData = {
+de.kutilek.MasterGrid.type = units;
+de.kutilek.MasterGrid.value = (10,10);
+};
+},
+);
+instances = (
+{
+axesValues = (
+100,
+);
+customParameters = (
+{
+name = panose;
+value = (
+2,
+0,
+0,
+9,
+0,
+0,
+0,
+0,
+0,
+0,
+);
+},
+{
+name = "TTFAutohint options";
+value = "--Increase-x-height=0";
+},
+);
+id = "F2FA69E8-F0F9-43F3-9BEC-4DF187BD381E";
+instanceInterpolations = {
+"EDF5EB54-295C-4C90-9A2F-67CD82979CFF" = 1;
+};
+isItalic = 1;
+linkStyle = Thin;
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = ENG;
+value = "Thin Italic";
+},
+);
+},
+);
+weightClass = 100;
+},
+{
+axesValues = (
+220,
+);
+customParameters = (
+{
+name = panose;
+value = (
+2,
+0,
+0,
+9,
+0,
+0,
+0,
+0,
+0,
+0,
+);
+},
+{
+name = "TTFAutohint options";
+value = "--Increase-x-height=0";
+},
+);
+id = "DAD77979-517F-42EF-9A2D-62A1D8495C62";
+instanceInterpolations = {
+"CCC0BD40-BA8C-414E-B576-CF0B94E6C996" = 0.4;
+"EDF5EB54-295C-4C90-9A2F-67CD82979CFF" = 0.6;
+};
+isItalic = 1;
+linkStyle = ExtraLight;
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = ENG;
+value = "ExtraLight Italic";
+},
+);
+},
+);
+weightClass = 200;
+},
+{
+axesValues = (
+320,
+);
+customParameters = (
+{
+name = panose;
+value = (
+2,
+0,
+0,
+9,
+0,
+0,
+0,
+0,
+0,
+0,
+);
+},
+{
+name = "TTFAutohint options";
+value = "--Increase-x-height=0";
+},
+);
+id = "060EF3C8-9CB2-4F28-8212-089F0172CC61";
+instanceInterpolations = {
+"CCC0BD40-BA8C-414E-B576-CF0B94E6C996" = 0.73333;
+"EDF5EB54-295C-4C90-9A2F-67CD82979CFF" = 0.26667;
+};
+isItalic = 1;
+linkStyle = Light;
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = ENG;
+value = "Light Italic";
+},
+);
+},
+);
+weightClass = 300;
+},
+{
+axesValues = (
+400,
+);
+customParameters = (
+{
+name = panose;
+value = (
+2,
+0,
+0,
+9,
+0,
+0,
+0,
+0,
+0,
+0,
+);
+},
+{
+name = "TTFAutohint options";
+value = "--Increase-x-height=0";
+},
+);
+id = "7AAEA52E-C7A0-4D3E-8718-7E074D5D3E6C";
+instanceInterpolations = {
+"CCC0BD40-BA8C-414E-B576-CF0B94E6C996" = 1;
+};
+isItalic = 1;
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = ENG;
+value = Italic;
+},
+);
+},
+);
+},
+{
+axesValues = (
+460,
+);
+customParameters = (
+{
+name = panose;
+value = (
+2,
+0,
+0,
+9,
+0,
+0,
+0,
+0,
+0,
+0,
+);
+},
+{
+name = "TTFAutohint options";
+value = "--Increase-x-height=0";
+},
+);
+id = "18F1D29A-27BC-40C6-AA30-B0DD96EAE677";
+instanceInterpolations = {
+"9ADF6715-3D0F-493D-8567-18A6FBCFC567" = 0.15;
+"CCC0BD40-BA8C-414E-B576-CF0B94E6C996" = 0.85;
+};
+isItalic = 1;
+linkStyle = Medium;
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = ENG;
+value = "Medium Italic";
+},
+);
+},
+);
+weightClass = 500;
+},
+{
+axesValues = (
+520,
+);
+customParameters = (
+{
+name = panose;
+value = (
+2,
+0,
+0,
+9,
+0,
+0,
+0,
+0,
+0,
+0,
+);
+},
+{
+name = "TTFAutohint options";
+value = "--Increase-x-height=0";
+},
+);
+id = "2244FDBB-7C8B-4525-966F-87630D2FF708";
+instanceInterpolations = {
+"9ADF6715-3D0F-493D-8567-18A6FBCFC567" = 0.3;
+"CCC0BD40-BA8C-414E-B576-CF0B94E6C996" = 0.7;
+};
+isItalic = 1;
+linkStyle = SemiBold;
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = ENG;
+value = "SemiBold Italic";
+},
+);
+},
+);
+weightClass = 600;
+},
+{
+axesValues = (
+634,
+);
+customParameters = (
+{
+name = panose;
+value = (
+2,
+0,
+0,
+9,
+0,
+0,
+0,
+0,
+0,
+0,
+);
+},
+{
+name = "TTFAutohint options";
+value = "--increase-x-height=0";
+},
+);
+id = "93F79D32-0363-4842-8477-EBA10CB48496";
+instanceInterpolations = {
+"9ADF6715-3D0F-493D-8567-18A6FBCFC567" = 0.585;
+"CCC0BD40-BA8C-414E-B576-CF0B94E6C996" = 0.415;
+};
+isBold = 1;
+isItalic = 1;
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = ENG;
+value = "Bold Italic";
+},
+);
+},
+);
+weightClass = 700;
+},
+{
+axesValues = (
+800,
+);
+customParameters = (
+{
+name = panose;
+value = (
+2,
+0,
+0,
+9,
+0,
+0,
+0,
+0,
+0,
+0,
+);
+},
+{
+name = "TTFAutohint options";
+value = "--increase-x-height=0";
+},
+);
+id = "0D6E19F9-E825-47A8-A94F-2FFFE1AD9C16";
+instanceInterpolations = {
+"9ADF6715-3D0F-493D-8567-18A6FBCFC567" = 1;
+};
+isItalic = 1;
+linkStyle = ExtraBold;
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = ENG;
+value = "ExtraBold Italic";
+},
+);
+},
+);
+weightClass = 800;
+},
+{
+customParameters = (
+{
+name = "Variable Font Origin";
+value = "CCC0BD40-BA8C-414E-B576-CF0B94E6C996";
+},
+);
+id = "599DB715-98E8-44E2-B4D1-1FBB56D9929C";
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = ENG;
+value = Regular;
+},
+);
+},
+);
+type = variable;
+},
+);
+metrics = (
+{
+type = ascender;
+},
+{
+type = "cap height";
+},
+{
+type = "x-height";
+},
+{
+type = baseline;
+},
+{
+type = descender;
+},
+{
+type = "italic angle";
+},
+);
+properties = (
+{
+key = copyrights;
+values = (
+{
+language = dflt;
+value = "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)";
+},
+);
+},
+{
+key = designers;
+values = (
+{
+language = dflt;
+value = "Philipp Nurullin, Konstantin Bulenkov";
+},
+);
+},
+{
+key = designerURL;
+value = "https://www.jetbrains.com";
+},
+{
+key = familyNames;
+values = (
+{
+language = dflt;
+value = "JetBrains Mono";
+},
+);
+},
+{
+key = licenses;
+values = (
+{
+language = dflt;
+value = "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL";
+},
+);
+},
+{
+key = licenseURL;
+value = "https://scripts.sil.org/OFL";
+},
+{
+key = manufacturers;
+values = (
+{
+language = dflt;
+value = JetBrains;
+},
+);
+},
+{
+key = manufacturerURL;
+value = "https://www.jetbrains.com";
+},
+{
+key = trademarks;
+values = (
+{
+language = dflt;
+value = "JetBrains Mono is a trademark of JetBrains s.r.o.";
+},
+);
+},
+{
+key = vendorID;
+value = JB;
+},
+);
+settings = {
+colorSpace = "apple-rgb";
+};
+stems = (
+{
+horizontal = 1;
+name = hStem0;
+},
+{
+name = vStem0;
+},
+{
+horizontal = 1;
+name = hStem1;
+},
+{
+name = vStem1;
+},
+);
+unitsPerEm = 1000;
+userData = {
+GSDimensionPlugin.Dimensions = {
+"9ADF6715-3D0F-493D-8567-18A6FBCFC567" = {
+HH = 140;
+HV = 150;
+OH = 130;
+OV = 150;
+nV = 150;
+oH = 130;
+oV = 150;
+tH = 135;
+};
+"CCC0BD40-BA8C-414E-B576-CF0B94E6C996" = {
+HH = 82;
+HV = 92;
+OH = 80;
+OV = 90;
+nV = 90;
+oH = 80;
+oV = 90;
+tH = 82;
+};
+"EDF5EB54-295C-4C90-9A2F-67CD82979CFF" = {
+HH = 45;
+HV = 50;
+OH = 44;
+OV = 50;
+nV = 50;
+oH = 44;
+oV = 50;
+tH = 45;
+};
+};
+};
+versionMajor = 2;
+versionMinor = 240;
+}
