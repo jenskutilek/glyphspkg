@@ -35,6 +35,39 @@ def single_to_package(input_path: "Path", output_path: "Path | None" = None) -> 
         else:
             output_file_path.unlink()
 
+    if glyphs_file.get(".formatVersion") == 4:
+        logger.info("Processing Glyphs 4 file format extensions...")
+        (output_file_path / "features").mkdir(parents=True)
+        existing: set[str] = set()
+        for key in ("classes", "featurePrefixes", "features"):
+            for ot_class in glyphs_file.get(key, []):
+                print(ot_class)
+                if "code" in ot_class:
+                    if key == "classes":
+                        kind = "@"
+                        class_name = ot_class.get("name")
+                    elif key == "featurePrefixes":
+                        kind = "_"
+                        class_name = ot_class.get("name")
+                    else:
+                        kind = ""
+                        class_name = ot_class.get("tag")
+                    if class_name is None:
+                        logger.error(f"Got empty class name: {ot_class}")
+                        continue
+
+                    unique_name = userNameToFileName(class_name, existing)
+
+                    class_file_name = f"{kind}{unique_name}.fea"
+                    existing.add(class_file_name)
+                    class_file_path = output_file_path / "features" / class_file_name
+                    class_content = ot_class["code"]
+                    ot_class["file"] = class_file_name
+                    del ot_class["code"]
+                    if class_content.strip():
+                        with open(class_file_path, "w", encoding="utf-8") as f:
+                            f.write(class_content)
+
     # Make the directory structure
     (output_file_path / "glyphs").mkdir(parents=True)
 
