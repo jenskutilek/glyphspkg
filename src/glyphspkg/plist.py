@@ -9,13 +9,13 @@ if TYPE_CHECKING:
 def parse_plist_from_path(
     plist_path: "Path",
 ) -> dict[Any, Any] | list[Any]:
-    with open(plist_path, "rb", encoding="utf-8") as f:
+    with open(plist_path, "r", encoding="utf-8") as f:
         d = f.read()
     return parse(d)
 
 
 def save_to_plist_path(obj: dict[Any, Any] | list[Any], plist_path: "Path") -> None:
-    with open(plist_path, "wb", encoding="utf-8") as f:
+    with open(plist_path, "w", encoding="utf-8") as f:
         openstep_plist.dump(
             obj,
             f,
