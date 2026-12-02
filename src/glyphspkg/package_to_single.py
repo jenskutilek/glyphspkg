@@ -12,6 +12,10 @@ logger = logging.getLogger(__name__)
 
 
 def package_to_single(input_path: "Path", output_path: "Path | None" = None) -> "Path":
+    output_file_path = build_output_file_path(input_path, output_path)
+    if input_path == output_file_path:
+        raise FileExistsError(f"Saving would overwrite the input file {input_path}")
+
     # The main dict
     glyphs_file = convert_fontinfo(input_path)
     if isinstance(glyphs_file, list):
@@ -53,11 +57,6 @@ def package_to_single(input_path: "Path", output_path: "Path | None" = None) -> 
     if uistate:
         # Why the different key casing?
         glyphs_file["DisplayStrings"] = uistate["displayStrings"]
-
-    output_file_path = build_output_file_path(input_path, output_path)
-    if input_path == output_file_path:
-        logger.error(f"Saving would overwrite the input file {input_path}")
-        raise FileExistsError
 
     logger.info(f"Saving: {output_file_path}")
     save_to_plist_path(glyphs_file, output_file_path)
