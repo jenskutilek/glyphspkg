@@ -197,7 +197,6 @@ def handleClash2(
 
 
 def unique_feature_file_name(key: str, ot_class: dict, existing: set[str]) -> str:
-    logger.warning(unique_feature_file_name)
     if key == "classes":
         class_name = ot_class.get("name")
         if class_name is None:
