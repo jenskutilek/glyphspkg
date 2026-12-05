@@ -51,12 +51,15 @@ def single_to_package(input_path: "Path", output_path: "Path | None" = None) -> 
                     if class_content is not None:
                         with open(class_file_path, "w", encoding="utf-8") as f:
                             f.write(class_content)
+
         if "note" in glyphs_file:
             note = glyphs_file["note"]
             if note is not None:
                 with open(output_file_path / "note.md", "w", encoding="utf-8") as f:
                     f.write(note)
             del glyphs_file["note"]
+
+        convert_kerning(glyphs_file, output_file_path)
 
     # Make the directory structure
     (output_file_path / "glyphs").mkdir(parents=True)
@@ -99,6 +102,19 @@ def convert_glyphs(
             glyph, output_path / "glyphs" / f"{userNameToFileName(name)}.glyph"
         )
     convert_order(order, output_path)
+
+
+def convert_kerning(
+    glyphs_file: dict[str, Any],
+    output_path: "Path",
+) -> None:
+    kerning = {}
+    for key in ("kerningLTR", "kerningRTL", "kerningVertical"):
+        data = glyphs_file.pop(key, None)
+        if data:
+            kerning[key] = data
+    if kerning:
+        save_to_plist_path(kerning, output_path / "kerning.plist")
 
 
 def convert_order(

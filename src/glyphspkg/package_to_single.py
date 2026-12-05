@@ -25,10 +25,6 @@ def package_to_single(input_path: "Path", output_path: "Path | None" = None) -> 
         )
         raise TypeError
 
-    note = convert_note(input_path)
-    if note is not None:
-        glyphs_file["note"] = note
-
     # Glyph order, is used to read individual glyphs files
     glyph_order = convert_order(input_path)
 
@@ -74,6 +70,22 @@ def package_to_single(input_path: "Path", output_path: "Path | None" = None) -> 
                     ot_class["code"] = class_content
                     del ot_class["file"]
 
+        note = convert_note(input_path)
+        if note is not None:
+            glyphs_file["note"] = note
+
+        kerning = convert_kerning(input_path)
+        if not isinstance(kerning, dict):
+            logger.error(
+                "Parse error. The kerning file should parse as a dict, not list: "
+                f"{input_path}"
+            )
+            raise TypeError
+        for key in ("kerningLTR", "kerningRTL", "kerningVertical"):
+            data = kerning.get(key)
+            if data:
+                glyphs_file[key] = data
+
     logger.info(f"Saving: {output_file_path}")
     save_to_plist_path(glyphs_file, output_file_path)
     return output_file_path
@@ -81,6 +93,14 @@ def package_to_single(input_path: "Path", output_path: "Path | None" = None) -> 
 
 def convert_fontinfo(input_path: "Path") -> dict[Any, Any] | list[Any]:
     return parse_plist_from_path(input_path / "fontinfo.plist")
+
+
+def convert_kerning(input_path: "Path") -> dict[Any, Any] | list[Any]:
+    kerning_path = input_path / "kerning.plist"
+    if kerning_path.is_file():
+        return parse_plist_from_path(input_path / "kerning.plist")
+    else:
+        return {}
 
 
 def convert_note(input_path: "Path") -> str | None:

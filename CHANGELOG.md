@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.3.1, released 2026-12-05
+## v0.3.2, released 2026-12-05
 
 - Support Glyphs 4 file formats
 - Only write UIState.plist if display strings are present
