@@ -1,7 +1,7 @@
 import logging
 from typing import TYPE_CHECKING, Any
 
-from glyphspkg.filenames import userNameToFileName
+from glyphspkg.filenames import unique_feature_file_name, userNameToFileName
 from glyphspkg.paths import build_output_file_path, rmdir
 from glyphspkg.plist import parse_plist_from_path, save_to_plist_path
 
@@ -41,25 +41,8 @@ def single_to_package(input_path: "Path", output_path: "Path | None" = None) -> 
         existing: set[str] = set()
         for key in ("classes", "featurePrefixes", "features"):
             for ot_class in glyphs_file.get(key, []):
-                print(ot_class)
                 if "code" in ot_class:
-                    if key == "classes":
-                        kind = "@"
-                        class_name = ot_class.get("name")
-                    elif key == "featurePrefixes":
-                        kind = "_"
-                        class_name = ot_class.get("name")
-                    else:
-                        kind = ""
-                        class_name = ot_class.get("tag")
-                    if class_name is None:
-                        logger.error(f"Got empty class name: {ot_class}")
-                        continue
-
-                    unique_name = userNameToFileName(class_name, existing)
-
-                    class_file_name = f"{kind}{unique_name}.fea"
-                    existing.add(class_file_name)
+                    class_file_name = unique_feature_file_name(key, ot_class, existing)
                     class_file_path = output_file_path / "features" / class_file_name
                     class_content = ot_class["code"]
                     ot_class["file"] = class_file_name

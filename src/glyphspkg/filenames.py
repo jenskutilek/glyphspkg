@@ -21,6 +21,7 @@ by Tal Leming and is copyright (c) 2005-2016, The RoboFab Developers:
 -	Just van Rossum
 """
 
+import logging
 from typing import TYPE_CHECKING
 
 illegalCharacters = r"\" * + / : < > ? [ \ ] | \0".split(" ")  # noqa: SIM905
@@ -32,6 +33,8 @@ maxFileNameLength = 255
 
 if TYPE_CHECKING:
     from collections.abc import Collection
+
+logger = logging.getLogger(__name__)
 
 
 class NameTranslationError(Exception):
@@ -188,3 +191,45 @@ def handleClash2(
         raise NameTranslationError("No unique name could be found.")
     # finished
     return finalName
+
+
+# Names for feature files in Glyphs 4, after https://github.com/schriftgestalt/GlyphsSDK/blob/Glyphs4/GlyphsFileFormat/GlyphsFileFormatv4.md
+
+
+def unique_feature_file_name(key: str, ot_class: dict, existing: set[str]) -> str:
+    logger.warning(unique_feature_file_name)
+    if key == "classes":
+        class_name = ot_class.get("name")
+        if class_name is None:
+            raise KeyError(f"Missing name key: {ot_class}")
+        if not class_name:
+            raise ValueError(f"Empty class name in {ot_class}")
+        prefix = "@"
+    elif key == "featurePrefixes":
+        class_name = ot_class.get("name")
+        if class_name is None:
+            raise KeyError(f"Missing name key: {ot_class}")
+        if not class_name:
+            raise ValueError(f"Empty feature prefix name in {ot_class}")
+        prefix = "_"
+    elif key == "features":
+        class_name = ot_class.get("tag")
+        if class_name is None:
+            raise KeyError(f"Missing tag key: {ot_class}")
+        if not class_name:
+            raise ValueError(f"Empty feature tag in {ot_class}")
+        prefix = ""
+    else:
+        raise ValueError(
+            f"Unknown OT code key: '{key}' (expected classes, featurePrefixes, or features)"
+        )
+
+    i = 1
+    class_file_name = f"{prefix}{class_name}"
+    while class_file_name.lower() in existing:
+        i += 1
+        class_file_name = f"{prefix}{class_name}.{i}"
+
+    existing.add(class_file_name.lower())
+
+    return f"{class_file_name}.fea"

@@ -1,6 +1,11 @@
 import unittest
 
-from glyphspkg.filenames import handleClash1, handleClash2, userNameToFileName
+from glyphspkg.filenames import (
+    handleClash1,
+    handleClash2,
+    unique_feature_file_name,
+    userNameToFileName,
+)
 
 
 class FilenamesTest(unittest.TestCase):
@@ -127,3 +132,48 @@ class FilenamesTest(unittest.TestCase):
         assert handleClash2(existing=e, prefix=prefix, suffix=suffix) == (
             "00000.2.0000000000"
         )
+
+    def test_unique_feature_file_name__classes(self) -> None:
+        key = "classes"
+        ot_class = {"name": "Uppercase"}
+        existing: set[str] = set()
+        # Add a class name
+        assert unique_feature_file_name(key, ot_class, existing) == "@Uppercase.fea"
+        assert existing == {"@uppercase"}
+        # Add the same name again
+        assert unique_feature_file_name(key, ot_class, existing) == "@Uppercase.2.fea"
+        assert existing == {"@uppercase", "@uppercase.2"}
+
+    def test_unique_feature_file_name__features(self) -> None:
+        key = "features"
+        ot_class = {"tag": "aalt"}
+        existing: set[str] = set()
+        # Add a class name
+        assert unique_feature_file_name(key, ot_class, existing) == "aalt.fea"
+        assert existing == {"aalt"}
+        # Add the same name again
+        assert unique_feature_file_name(key, ot_class, existing) == "aalt.2.fea"
+        assert existing == {"aalt", "aalt.2"}
+
+    def test_unique_feature_file_name__prefix(self) -> None:
+        key = "featurePrefixes"
+        ot_class = {"name": "MyPrefix"}
+        existing: set[str] = set()
+        # Add a class name
+        assert unique_feature_file_name(key, ot_class, existing) == "_MyPrefix.fea"
+        assert existing == {"_myprefix"}
+        # Add the same name again
+        assert unique_feature_file_name(key, ot_class, existing) == "_MyPrefix.2.fea"
+        assert existing == {"_myprefix", "_myprefix.2"}
+
+    def test_unique_feature_file_name__raises_missing_class_name(self) -> None:
+        key = "classes"
+        ot_class: dict = {}
+        existing: set[str] = set()
+        self.assertRaises(KeyError, unique_feature_file_name, key, ot_class, existing)
+
+    def test_unique_feature_file_name__raises_key(self) -> None:
+        key = "invalid"
+        ot_class = {"name": "MyPrefix"}
+        existing: set[str] = set()
+        self.assertRaises(ValueError, unique_feature_file_name, key, ot_class, existing)
