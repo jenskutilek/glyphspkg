@@ -65,8 +65,9 @@ def single_to_package(input_path: "Path", output_path: "Path | None" = None) -> 
     glyphs = glyphs_file.get("glyphs", [])
     convert_glyphs(glyphs, output_file_path)
 
-    uistate = {"displayStrings": glyphs_file.get("DisplayStrings", [])}
-    convert_uistate(uistate, output_file_path)
+    display_strings = glyphs_file.get("DisplayStrings", [])
+    if display_strings:
+        convert_uistate({"displayStrings": display_strings}, output_file_path)
 
     # Fontinfo
     # The font info is the original glyphs file structure with the separately written
@@ -108,7 +109,7 @@ def convert_order(
 
 
 def convert_uistate(
-    uistate: dict[Any, Any] | list[Any],
+    uistate: dict[str, list[str]],
     output_path: "Path",
 ) -> None:
     save_to_plist_path(uistate, output_path / "UIState.plist")
