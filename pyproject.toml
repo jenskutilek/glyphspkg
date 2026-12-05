@@ -1,6 +1,6 @@
 [project]
 name = "glyphspkg"
-version = "0.2.1"
+version = "0.3.0"
 description = "Converter from .glyphspackage to .glyphs files and vice versa."
 keywords = ["fonttools", "glyphsLib"]
 
@@ -43,8 +43,8 @@ test = [
   "pytest-cov >= 7.1.0",
   "pytest >= 9.2.0",
   "tox-gh >= 1.9.4",
-  "tox-uv >= 1.37.10",
-  "tox >= 4.67.19",
+  "tox-uv >= 1.37.11",
+  "tox >= 4.67.21",
   { include-group = "dev" },
 ]
 
