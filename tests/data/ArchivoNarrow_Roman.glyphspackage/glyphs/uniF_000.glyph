@@ -1,0 +1,16 @@
+{
+glyphname = uniF000;
+kernLeft = uniF000;
+kernRight = uniF000;
+layers = (
+{
+layerId = UUID0;
+width = 600;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+width = 600;
+},
+);
+unicode = 61440;
+}

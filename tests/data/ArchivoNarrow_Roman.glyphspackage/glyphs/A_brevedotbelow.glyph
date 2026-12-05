@@ -1,0 +1,42 @@
+{
+glyphname = Abrevedotbelow;
+kernLeft = A;
+kernRight = A;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (225,0);
+ref = dotbelowcomb.case;
+},
+{
+pos = (149,160);
+ref = brevecomb.case;
+},
+);
+width = 547;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = A;
+},
+{
+pos = (232,0);
+ref = dotbelowcomb.case;
+},
+{
+pos = (162,160);
+ref = brevecomb.case;
+},
+);
+width = 592;
+},
+);
+unicode = 7862;
+}

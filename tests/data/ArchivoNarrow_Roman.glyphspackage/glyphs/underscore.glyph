@@ -1,0 +1,38 @@
+{
+glyphname = underscore;
+kernLeft = period;
+kernRight = period;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(455,-124,l),
+(455,-71,l),
+(0,-71,l),
+(0,-124,l),
+);
+},
+);
+width = 456;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(455,-132,l),
+(455,-63,l),
+(0,-63,l),
+(0,-132,l),
+);
+},
+);
+width = 456;
+},
+);
+unicode = 95;
+}

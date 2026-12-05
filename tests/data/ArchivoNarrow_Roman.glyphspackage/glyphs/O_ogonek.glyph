@@ -1,0 +1,34 @@
+{
+glyphname = Oogonek;
+kernLeft = O;
+kernRight = O;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+ref = O;
+},
+{
+pos = (226,0);
+ref = ogonekcomb.case;
+},
+);
+width = 638;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (218,0);
+ref = ogonekcomb.case;
+},
+);
+width = 638;
+},
+);
+unicode = 490;
+}

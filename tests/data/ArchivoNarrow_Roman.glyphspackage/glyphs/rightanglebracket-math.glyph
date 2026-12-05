@@ -1,0 +1,42 @@
+{
+glyphname = "rightanglebracket-math";
+kernLeft = "rightanglebracket-math";
+kernRight = "rightanglebracket-math";
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(101,-157,l),
+(243,296,l),
+(101,735,l),
+(40,735,l),
+(142,296,l),
+(40,-157,l),
+);
+},
+);
+width = 273;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(117,-157,l),
+(253,296,l),
+(117,735,l),
+(30,735,l),
+(128,296,l),
+(30,-157,l),
+);
+},
+);
+width = 273;
+},
+);
+unicode = 10217;
+}

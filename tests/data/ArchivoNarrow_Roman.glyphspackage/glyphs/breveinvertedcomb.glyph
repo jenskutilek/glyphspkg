@@ -1,0 +1,78 @@
+{
+glyphname = breveinvertedcomb;
+kernLeft = breveinvertedcomb;
+kernRight = breveinvertedcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (124,526);
+},
+{
+name = top;
+pos = (124,693);
+},
+);
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(64,596,l),
+(67,610,o),
+(90,629,o),
+(123,629,cs),
+(157,629,o),
+(181,610,o),
+(183,596,c),
+(247,596,l),
+(247,641,o),
+(200,693,o),
+(123,693,cs),
+(47,693,o),
+(0,641,o),
+(0,596,c),
+);
+},
+);
+width = 247;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (135,526);
+},
+{
+name = top;
+pos = (135,703);
+},
+);
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(75,596,l),
+(78,610,o),
+(101,629,o),
+(134,629,cs),
+(168,629,o),
+(192,610,o),
+(194,596,c),
+(268,596,l),
+(268,646,o),
+(217,703,o),
+(134,703,cs),
+(52,703,o),
+(1,646,o),
+(1,596,c),
+);
+},
+);
+width = 273;
+},
+);
+unicode = 785;
+}

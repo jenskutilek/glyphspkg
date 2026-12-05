@@ -1,0 +1,50 @@
+{
+glyphname = strokelongcomb;
+kernLeft = strokelongcomb;
+kernRight = strokelongcomb;
+layers = (
+{
+anchors = (
+{
+name = _center;
+pos = (276,370);
+},
+);
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(552,331,l),
+(552,409,l),
+(0,409,l),
+(0,331,l),
+);
+},
+);
+width = 552;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (286,370);
+},
+);
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(573,324,l),
+(573,416,l),
+(0,416,l),
+(0,324,l),
+);
+},
+);
+width = 573;
+},
+);
+unicode = 822;
+}

@@ -1,0 +1,84 @@
+{
+glyphname = icircumflex;
+kernLeft = i;
+kernRight = i;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(155,0,l),
+(155,526,l),
+(73,526,l),
+(73,0,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(70,587,l),
+(115,666,l),
+(159,587,l),
+(239,587,l),
+(154,722,l),
+(76,722,l),
+(-11,587,l),
+);
+},
+);
+};
+layerId = UUID0;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-11,0);
+ref = circumflexcomb;
+},
+);
+width = 228;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(174,0,l),
+(174,526,l),
+(54,526,l),
+(54,0,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(70,588,l),
+(115,657,l),
+(159,588,l),
+(249,588,l),
+(164,723,l),
+(66,723,l),
+(-21,588,l),
+);
+},
+);
+};
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-21,0);
+ref = circumflexcomb;
+},
+);
+width = 228;
+},
+);
+unicode = 238;
+}

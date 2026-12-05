@@ -1,0 +1,38 @@
+{
+glyphname = horizontalbar;
+kernLeft = horizontalbar;
+kernRight = horizontalbar;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(720,233,l),
+(720,308,l),
+(100,308,l),
+(100,233,l),
+);
+},
+);
+width = 820;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(720,223,l),
+(720,318,l),
+(100,318,l),
+(100,223,l),
+);
+},
+);
+width = 820;
+},
+);
+unicode = 8213;
+}

@@ -1,0 +1,96 @@
+{
+glyphname = Idieresis;
+kernLeft = I;
+kernRight = I;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(158,0,l),
+(158,686,l),
+(70,686,l),
+(70,0,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(83,788,l),
+(83,883,l),
+(-4,883,l),
+(-4,788,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(233,788,l),
+(233,883,l),
+(146,883,l),
+(146,788,l),
+);
+},
+);
+};
+layerId = UUID0;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-5,160);
+ref = dieresiscomb.case;
+},
+);
+width = 228;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(178,0,l),
+(178,686,l),
+(50,686,l),
+(50,0,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(77,774,l),
+(77,883,l),
+(-23,883,l),
+(-23,774,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(252,774,l),
+(252,883,l),
+(152,883,l),
+(152,774,l),
+);
+},
+);
+};
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-24,160);
+ref = dieresiscomb.case;
+},
+);
+width = 228;
+},
+);
+unicode = 207;
+}

@@ -1,0 +1,74 @@
+{
+glyphname = horncomb;
+kernLeft = horncomb;
+kernRight = horncomb;
+layers = (
+{
+anchors = (
+{
+name = _topright;
+pos = (0,526);
+},
+{
+name = topright;
+pos = (0,640);
+},
+);
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(75,476,ls),
+(139,476,o),
+(180,516,o),
+(180,579,cs),
+(180,640,l),
+(114,640,l),
+(114,579,ls),
+(114,543,o),
+(99,526,o),
+(55,526,cs),
+(0,526,l),
+(0,476,l),
+);
+},
+);
+width = 180;
+},
+{
+anchors = (
+{
+name = _topright;
+pos = (0,526);
+},
+{
+name = topright;
+pos = (0,640);
+},
+);
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(80,466,ls),
+(159,466,o),
+(210,510,o),
+(210,579,cs),
+(210,640,l),
+(125,640,l),
+(125,579,ls),
+(125,543,o),
+(108,526,o),
+(60,526,cs),
+(0,526,l),
+(0,466,l),
+);
+},
+);
+width = 210;
+},
+);
+unicode = 795;
+}

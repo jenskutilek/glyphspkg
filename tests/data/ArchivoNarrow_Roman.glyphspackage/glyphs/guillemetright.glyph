@@ -1,0 +1,64 @@
+{
+glyphname = guillemetright;
+kernLeft = guilsinglright;
+kernRight = guilsinglright;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(261,126,l),
+(402,326,l),
+(261,526,l),
+(190,526,l),
+(303,326,l),
+(190,126,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(109,126,l),
+(251,326,l),
+(109,526,l),
+(39,526,l),
+(151,326,l),
+(39,126,l),
+);
+},
+);
+width = 456;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(301,126,l),
+(437,326,l),
+(301,526,l),
+(210,526,l),
+(318,326,l),
+(210,126,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(118,126,l),
+(254,326,l),
+(118,526,l),
+(27,526,l),
+(135,326,l),
+(27,126,l),
+);
+},
+);
+width = 456;
+},
+);
+unicode = 187;
+}

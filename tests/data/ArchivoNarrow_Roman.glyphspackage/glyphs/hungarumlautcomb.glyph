@@ -1,0 +1,80 @@
+{
+glyphname = hungarumlautcomb;
+kernLeft = hungarumlautcomb;
+kernRight = hungarumlautcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (100,526);
+},
+{
+name = top;
+pos = (100,723);
+},
+);
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(203,591,l),
+(287,720,l),
+(286,723,l),
+(196,723,l),
+(134,591,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(73,591,l),
+(157,720,l),
+(156,723,l),
+(66,723,l),
+(4,591,l),
+);
+},
+);
+width = 273;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (117,526);
+},
+{
+name = top;
+pos = (117,723);
+},
+);
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(223,591,l),
+(307,720,l),
+(306,723,l),
+(206,723,l),
+(144,591,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(83,591,l),
+(167,720,l),
+(166,723,l),
+(66,723,l),
+(4,591,l),
+);
+},
+);
+width = 273;
+},
+);
+unicode = 779;
+}

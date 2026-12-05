@@ -1,0 +1,78 @@
+{
+glyphname = Idotaccent;
+kernLeft = I;
+kernRight = I;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(158,0,l),
+(158,686,l),
+(70,686,l),
+(70,0,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(158,788,l),
+(158,883,l),
+(71,883,l),
+(71,788,l),
+);
+},
+);
+};
+layerId = UUID0;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (69,160);
+ref = dotaccentcomb.case;
+},
+);
+width = 228;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(178,0,l),
+(178,686,l),
+(50,686,l),
+(50,0,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(168,768,l),
+(168,883,l),
+(61,883,l),
+(61,768,l),
+);
+},
+);
+};
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (50,160);
+ref = dotaccentcomb.case;
+},
+);
+width = 228;
+},
+);
+unicode = 304;
+}

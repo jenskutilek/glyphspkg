@@ -1,0 +1,30 @@
+{
+glyphname = sixinferior;
+kernLeft = sixsuperior;
+kernRight = sixsuperior;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+pos = (0,-600);
+ref = sixsuperior;
+},
+);
+width = 273;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+pos = (0,-600);
+ref = sixsuperior;
+},
+);
+width = 273;
+},
+);
+metricLeft = six;
+metricRight = six;
+unicode = 8326;
+}

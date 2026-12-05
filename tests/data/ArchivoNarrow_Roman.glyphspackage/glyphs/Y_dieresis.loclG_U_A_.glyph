@@ -1,0 +1,33 @@
+{
+glyphname = Ydieresis.loclGUA;
+kernLeft = Y.loclGUA;
+kernRight = Y.loclGUA;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+ref = Y.loclGUA;
+},
+{
+pos = (151,160);
+ref = dieresiscomb.case;
+},
+);
+width = 540;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = Y.loclGUA;
+},
+{
+pos = (132,160);
+ref = dieresiscomb.case;
+},
+);
+width = 540;
+},
+);
+}

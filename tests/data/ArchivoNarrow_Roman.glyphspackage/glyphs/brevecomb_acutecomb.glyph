@@ -1,0 +1,33 @@
+{
+glyphname = brevecomb_acutecomb;
+kernLeft = brevecomb;
+kernRight = brevecomb;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+ref = brevecomb;
+},
+{
+pos = (66,124);
+ref = acutecomb;
+},
+);
+width = 247;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = brevecomb;
+},
+{
+pos = (65,124);
+ref = acutecomb;
+},
+);
+width = 267;
+},
+);
+}

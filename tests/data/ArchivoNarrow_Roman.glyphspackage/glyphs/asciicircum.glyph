@@ -1,0 +1,44 @@
+{
+glyphname = asciicircum;
+kernLeft = asterisk;
+kernRight = asterisk;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(94,294,l),
+(193,609,l),
+(294,294,l),
+(384,294,l),
+(247,686,l),
+(140,686,l),
+(4,294,l),
+);
+},
+);
+width = 385;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(142,294,l),
+(241,564,l),
+(342,294,l),
+(452,294,l),
+(295,686,l),
+(188,686,l),
+(32,294,l),
+);
+},
+);
+width = 479;
+},
+);
+unicode = 94;
+}

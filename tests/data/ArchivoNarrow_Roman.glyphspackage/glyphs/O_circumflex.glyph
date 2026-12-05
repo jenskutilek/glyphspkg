@@ -1,0 +1,66 @@
+{
+glyphname = Ocircumflex;
+kernLeft = O;
+kernRight = O;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(275,747,l),
+(320,826,l),
+(364,747,l),
+(444,747,l),
+(359,882,l),
+(281,882,l),
+(195,747,l),
+);
+},
+);
+};
+layerId = UUID0;
+shapes = (
+{
+ref = O;
+},
+{
+pos = (194,160);
+ref = circumflexcomb.case;
+},
+);
+width = 638;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(275,748,l),
+(320,817,l),
+(364,748,l),
+(454,748,l),
+(369,883,l),
+(271,883,l),
+(185,748,l),
+);
+},
+);
+};
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (184,160);
+ref = circumflexcomb.case;
+},
+);
+width = 638;
+},
+);
+unicode = 212;
+}

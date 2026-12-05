@@ -1,0 +1,74 @@
+{
+glyphname = equivalence;
+kernLeft = equivalence;
+kernRight = equivalence;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(435,432,l),
+(435,516,l),
+(43,516,l),
+(43,432,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(435,7,l),
+(435,90,l),
+(43,90,l),
+(43,7,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(435,219,l),
+(435,303,l),
+(43,303,l),
+(43,219,l),
+);
+},
+);
+width = 478;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(445,442,l),
+(445,546,l),
+(33,546,l),
+(33,442,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(445,17,l),
+(445,120,l),
+(33,120,l),
+(33,17,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(445,229,l),
+(445,333,l),
+(33,333,l),
+(33,229,l),
+);
+},
+);
+width = 478;
+},
+);
+unicode = 8801;
+}

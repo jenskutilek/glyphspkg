@@ -1,0 +1,63 @@
+{
+glyphname = caroncomb.case;
+kernLeft = caroncomb.case;
+kernRight = caroncomb.case;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (125,526);
+},
+{
+name = top;
+pos = (125,693);
+},
+);
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(163,588,l),
+(249,693,l),
+(169,693,l),
+(124,644,l),
+(80,693,l),
+(0,693,l),
+(85,588,l),
+);
+},
+);
+width = 249;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (135,526);
+},
+{
+name = top;
+pos = (135,686);
+},
+);
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(184,588,l),
+(269,693,l),
+(179,693,l),
+(135,654,l),
+(90,693,l),
+(0,693,l),
+(86,588,l),
+);
+},
+);
+width = 269;
+},
+);
+}

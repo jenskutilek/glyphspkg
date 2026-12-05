@@ -1,0 +1,56 @@
+{
+glyphname = exclam;
+kernLeft = exclam;
+kernRight = exclam;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(147,171,l),
+(173,686,l),
+(60,686,l),
+(85,171,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(167,0,l),
+(167,108,l),
+(67,108,l),
+(67,0,l),
+);
+},
+);
+width = 228;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(177,197,l),
+(213,686,l),
+(60,686,l),
+(95,197,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(206,0,l),
+(206,137,l),
+(68,137,l),
+(68,0,l),
+);
+},
+);
+width = 273;
+},
+);
+unicode = 33;
+}

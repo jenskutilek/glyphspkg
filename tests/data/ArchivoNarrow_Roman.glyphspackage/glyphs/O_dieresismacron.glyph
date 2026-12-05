@@ -1,0 +1,42 @@
+{
+glyphname = Odieresismacron;
+kernLeft = O;
+kernRight = O;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+ref = O;
+},
+{
+pos = (200,160);
+ref = dieresiscomb.case;
+},
+{
+pos = (194,357);
+ref = macroncomb.case;
+},
+);
+width = 638;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (181,160);
+ref = dieresiscomb.case;
+},
+{
+pos = (191,357);
+ref = macroncomb.case;
+},
+);
+width = 638;
+},
+);
+unicode = 554;
+}

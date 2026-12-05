@@ -1,0 +1,42 @@
+{
+glyphname = ecircumflexhookabove;
+kernLeft = e;
+kernRight = e;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (103,0);
+ref = circumflexcomb;
+},
+{
+pos = (160,167);
+ref = hookabovecomb;
+},
+);
+width = 456;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = e;
+},
+{
+pos = (93,0);
+ref = circumflexcomb;
+},
+{
+pos = (158,167);
+ref = hookabovecomb;
+},
+);
+width = 456;
+},
+);
+unicode = 7875;
+}

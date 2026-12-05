@@ -1,0 +1,34 @@
+{
+glyphname = Ucaron;
+kernLeft = U;
+kernRight = U;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+ref = U;
+},
+{
+pos = (171,160);
+ref = caroncomb.case;
+},
+);
+width = 592;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = U;
+},
+{
+pos = (161,160);
+ref = caroncomb.case;
+},
+);
+width = 592;
+},
+);
+unicode = 467;
+}

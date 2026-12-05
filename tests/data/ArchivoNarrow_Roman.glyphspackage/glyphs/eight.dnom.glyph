@@ -1,0 +1,27 @@
+{
+glyphname = eight.dnom;
+kernLeft = eightsuperior;
+kernRight = eightsuperior;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+pos = (0,-440);
+ref = eightsuperior;
+},
+);
+width = 273;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+pos = (0,-440);
+ref = eightsuperior;
+},
+);
+width = 273;
+},
+);
+}

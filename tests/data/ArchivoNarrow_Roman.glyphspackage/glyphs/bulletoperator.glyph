@@ -1,0 +1,38 @@
+{
+glyphname = bulletoperator;
+kernLeft = hyphen;
+kernRight = hyphen;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(186,288,l),
+(186,399,l),
+(85,399,l),
+(85,288,l),
+);
+},
+);
+width = 273;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(198,276,l),
+(198,411,l),
+(73,411,l),
+(73,276,l),
+);
+},
+);
+width = 273;
+},
+);
+unicode = 8729;
+}

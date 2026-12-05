@@ -1,0 +1,44 @@
+{
+glyphname = fiveeighths;
+kernLeft = five.numr;
+kernRight = fivesuperior;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+ref = five.numr;
+},
+{
+pos = (273,0);
+ref = fraction;
+},
+{
+pos = (410,0);
+ref = eight.dnom;
+},
+);
+width = 683;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = five.numr;
+},
+{
+pos = (273,0);
+ref = fraction;
+},
+{
+pos = (410,0);
+ref = eight.dnom;
+},
+);
+width = 683;
+},
+);
+metricLeft = five.numr;
+metricRight = five.numr;
+unicode = 8541;
+}

@@ -1,0 +1,57 @@
+{
+glyphname = macroncomb.case;
+kernLeft = macroncomb.case;
+kernRight = macroncomb.case;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (125,526);
+},
+{
+name = top;
+pos = (125,671);
+},
+);
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(250,599,l),
+(250,671,l),
+(0,671,l),
+(0,599,l),
+);
+},
+);
+width = 250;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (128,526);
+},
+{
+name = top;
+pos = (128,686);
+},
+);
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(255,599,l),
+(255,686,l),
+(0,686,l),
+(0,599,l),
+);
+},
+);
+width = 255;
+},
+);
+}

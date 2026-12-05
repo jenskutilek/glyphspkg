@@ -1,0 +1,56 @@
+{
+glyphname = brokenbar;
+kernLeft = bar;
+kernRight = bar;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(146,343,l),
+(146,723,l),
+(67,723,l),
+(67,343,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(146,-173,l),
+(146,207,l),
+(67,207,l),
+(67,-173,l),
+);
+},
+);
+width = 213;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(160,351,l),
+(160,723,l),
+(70,723,l),
+(70,351,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(160,-173,l),
+(160,199,l),
+(70,199,l),
+(70,-173,l),
+);
+},
+);
+width = 230;
+},
+);
+unicode = 166;
+}

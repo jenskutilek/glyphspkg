@@ -1,0 +1,64 @@
+{
+glyphname = circumflexcomb;
+kernLeft = circumflexcomb;
+kernRight = circumflexcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (125,526);
+},
+{
+name = top;
+pos = (125,693);
+},
+);
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(80,587,l),
+(125,666,l),
+(169,587,l),
+(249,587,l),
+(164,722,l),
+(86,722,l),
+(0,587,l),
+);
+},
+);
+width = 249;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (135,526);
+},
+{
+name = top;
+pos = (135,693);
+},
+);
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(90,588,l),
+(135,657,l),
+(179,588,l),
+(269,588,l),
+(184,723,l),
+(86,723,l),
+(0,588,l),
+);
+},
+);
+width = 269;
+},
+);
+unicode = 770;
+}

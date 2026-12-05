@@ -1,0 +1,62 @@
+{
+glyphname = Ograve;
+kernLeft = O;
+kernRight = O;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(379,751,l),
+(293,883,l),
+(203,883,l),
+(202,880,l),
+(310,751,l),
+);
+},
+);
+};
+layerId = UUID0;
+shapes = (
+{
+ref = O;
+},
+{
+pos = (195,160);
+ref = gravecomb.case;
+},
+);
+width = 638;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(388,751,l),
+(302,883,l),
+(182,883,l),
+(181,880,l),
+(289,751,l),
+);
+},
+);
+};
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (181,160);
+ref = gravecomb.case;
+},
+);
+width = 638;
+},
+);
+unicode = 210;
+}

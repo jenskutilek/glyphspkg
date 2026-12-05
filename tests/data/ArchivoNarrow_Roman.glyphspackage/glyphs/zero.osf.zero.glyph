@@ -1,0 +1,43 @@
+{
+glyphname = zero.osf.zero;
+kernLeft = zero.tf.zero;
+kernRight = zero.tf.zero;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(193,39,l),
+(307,559,l),
+(263,559,l),
+(149,39,l),
+);
+},
+{
+ref = zero.tosf;
+},
+);
+width = 456;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(196,39,l),
+(310,559,l),
+(261,559,l),
+(147,39,l),
+);
+},
+{
+ref = zero.tosf;
+},
+);
+width = 456;
+},
+);
+}

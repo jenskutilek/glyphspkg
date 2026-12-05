@@ -1,0 +1,66 @@
+{
+glyphname = napostrophe;
+kernLeft = n;
+kernRight = n;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(104,523,l),
+(133,601,l),
+(133,685,l),
+(47,685,l),
+(47,594,l),
+(82,594,l),
+(59,523,l),
+);
+},
+);
+};
+layerId = UUID0;
+shapes = (
+{
+ref = n;
+},
+{
+pos = (-26,-37);
+ref = apostrophemod;
+},
+);
+width = 456;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(146,479,l),
+(191,574,l),
+(191,686,l),
+(67,686,l),
+(67,563,l),
+(116,563,l),
+(81,479,l),
+);
+},
+);
+};
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = n;
+},
+{
+pos = (-59,-37);
+ref = apostrophemod;
+},
+);
+width = 501;
+},
+);
+unicode = 329;
+}

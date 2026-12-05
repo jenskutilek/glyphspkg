@@ -1,0 +1,80 @@
+{
+glyphname = igrave;
+kernLeft = i;
+kernRight = i;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(155,0,l),
+(155,526,l),
+(73,526,l),
+(73,0,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(174,591,l),
+(88,723,l),
+(-2,723,l),
+(-3,720,l),
+(105,591,l),
+);
+},
+);
+};
+layerId = UUID0;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-10,0);
+ref = gravecomb;
+},
+);
+width = 228;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(174,0,l),
+(174,526,l),
+(54,526,l),
+(54,0,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(183,591,l),
+(97,723,l),
+(-23,723,l),
+(-24,720,l),
+(84,591,l),
+);
+},
+);
+};
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-45,0);
+ref = gravecomb;
+},
+);
+width = 228;
+},
+);
+unicode = 236;
+}

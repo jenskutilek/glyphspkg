@@ -1,0 +1,837 @@
+{
+.appVersion = "4208";
+.formatVersion = 4;
+axes = (
+{
+name = Weight;
+tag = wght;
+},
+);
+classes = (
+{
+automatic = 1;
+file = "@Uppercase.fea";
+name = Uppercase;
+},
+);
+customParameters = (
+{
+name = fsType;
+value = (
+);
+},
+{
+name = "Write lastChange";
+value = 0;
+},
+{
+name = "Use Line Breaks";
+value = 1;
+},
+{
+name = "Use Typo Metrics";
+value = 1;
+},
+{
+name = "Family Alignment Zones";
+value = (
+{
+pos = 723;
+size = 8;
+},
+{
+pos = 686;
+size = 12;
+},
+{
+pos = 526;
+size = 12;
+},
+{
+pos = 0;
+size = -12;
+},
+{
+pos = -182;
+size = 8;
+},
+);
+},
+);
+date = "2018-08-12 18:40:29 +0000";
+featurePrefixes = (
+{
+automatic = 1;
+file = _Languagesystems.fea;
+name = Languagesystems;
+},
+);
+features = (
+{
+automatic = 1;
+file = aalt.fea;
+tag = aalt;
+},
+{
+automatic = 1;
+file = ccmp.fea;
+tag = ccmp;
+},
+{
+automatic = 1;
+file = locl.fea;
+tag = locl;
+},
+{
+automatic = 1;
+file = subs.fea;
+tag = subs;
+},
+{
+automatic = 1;
+file = sinf.fea;
+tag = sinf;
+},
+{
+automatic = 1;
+file = sups.fea;
+tag = sups;
+},
+{
+automatic = 1;
+file = numr.fea;
+tag = numr;
+},
+{
+automatic = 1;
+file = dnom.fea;
+tag = dnom;
+},
+{
+automatic = 1;
+file = frac.fea;
+tag = frac;
+},
+{
+automatic = 1;
+file = ordn.fea;
+tag = ordn;
+},
+{
+file = salt.fea;
+tag = salt;
+},
+{
+automatic = 1;
+file = lnum.fea;
+tag = lnum;
+},
+{
+automatic = 1;
+file = pnum.fea;
+tag = pnum;
+},
+{
+automatic = 1;
+file = tnum.fea;
+tag = tnum;
+},
+{
+automatic = 1;
+file = onum.fea;
+tag = onum;
+},
+{
+automatic = 1;
+file = case.fea;
+tag = case;
+},
+{
+automatic = 1;
+file = liga.fea;
+tag = liga;
+},
+{
+automatic = 1;
+file = zero.fea;
+tag = zero;
+},
+{
+automatic = 1;
+file = cpsp.fea;
+tag = cpsp;
+},
+);
+fontMaster = (
+{
+axesValues = (
+82,
+);
+customParameters = (
+{
+name = typoAscender;
+value = 1035;
+},
+{
+name = typoDescender;
+value = -312;
+},
+{
+name = typoLineGap;
+value = 0;
+},
+{
+name = winAscent;
+value = 1050;
+},
+{
+name = winDescent;
+value = 303;
+},
+{
+name = hheaAscender;
+value = 878;
+},
+{
+name = hheaDescender;
+value = -210;
+},
+{
+name = hheaLineGap;
+value = 0;
+},
+{
+name = TTFStems;
+value = (
+{
+horizontal = 1;
+name = "Stem:0";
+width = 81;
+},
+{
+horizontal = 1;
+name = "Stem:1";
+width = 73;
+},
+{
+horizontal = 1;
+name = "Stem:2";
+width = 84;
+},
+{
+horizontal = 0;
+name = "Stem:3";
+width = 82;
+},
+{
+horizontal = 0;
+name = "Stem:4";
+width = 88;
+},
+{
+horizontal = 0;
+name = "Stem:5";
+width = 86;
+},
+{
+horizontal = 0;
+name = "Stem:6";
+width = 92;
+},
+);
+},
+{
+name = TTFZones;
+value = (
+{
+name = ascender;
+pos = 723;
+size = 8;
+},
+{
+name = capHeight;
+pos = 686;
+size = 12;
+},
+{
+name = xHeight;
+pos = 526;
+size = 12;
+},
+{
+name = baseline;
+pos = 0;
+size = -12;
+},
+{
+name = descender;
+pos = -182;
+size = 8;
+},
+);
+},
+);
+guides = (
+{
+angle = 90;
+orientation = center;
+pos = (18,570);
+},
+{
+orientation = center;
+pos = (74,-172);
+},
+{
+orientation = center;
+pos = (175,786);
+},
+{
+orientation = center;
+pos = (175,487);
+},
+{
+orientation = center;
+pos = (293,435);
+},
+{
+orientation = center;
+pos = (158,709);
+},
+{
+orientation = center;
+pos = (175,798);
+},
+{
+orientation = center;
+pos = (293,428);
+},
+{
+orientation = center;
+pos = (74,198);
+},
+{
+orientation = center;
+pos = (74,-172);
+},
+);
+id = UUID0;
+metricValues = (
+{
+over = 8;
+pos = 723;
+},
+{
+over = 12;
+pos = 686;
+},
+{
+over = 12;
+pos = 526;
+},
+{
+over = -12;
+},
+{
+over = 8;
+pos = -182;
+},
+{
+},
+);
+name = Regular;
+stemValues = (
+81,
+73,
+84,
+82,
+88,
+86,
+92,
+);
+userData = {
+GSCornerRadius = 95;
+};
+},
+{
+axesValues = (
+120,
+);
+customParameters = (
+{
+name = TTFStems;
+value = (
+{
+horizontal = 1;
+name = "Stem:0";
+width = 110;
+},
+{
+horizontal = 1;
+name = "Stem:1";
+width = 101;
+},
+{
+horizontal = 1;
+name = "Stem:2";
+width = 114;
+},
+{
+horizontal = 0;
+name = "Stem:3";
+width = 120;
+},
+{
+horizontal = 0;
+name = "Stem:4";
+width = 128;
+},
+{
+horizontal = 0;
+name = "Stem:5";
+width = 125;
+},
+{
+horizontal = 0;
+name = "Stem:6";
+width = 132;
+},
+);
+},
+{
+name = TTFZones;
+value = (
+{
+name = ascender;
+pos = 723;
+size = 8;
+},
+{
+name = capHeight;
+pos = 686;
+size = 12;
+},
+{
+name = xHeight;
+pos = 526;
+size = 12;
+},
+{
+name = baseline;
+pos = 0;
+size = -12;
+},
+{
+name = descender;
+pos = -182;
+size = 10;
+},
+);
+},
+{
+name = typoAscender;
+value = 1035;
+},
+{
+name = typoDescender;
+value = -312;
+},
+{
+name = typoLineGap;
+value = 0;
+},
+{
+name = winAscent;
+value = 1050;
+},
+{
+name = winDescent;
+value = 303;
+},
+{
+name = hheaAscender;
+value = 878;
+},
+{
+name = hheaDescender;
+value = -210;
+},
+{
+name = hheaLineGap;
+value = 0;
+},
+);
+guides = (
+{
+orientation = center;
+pos = (462,433);
+},
+{
+orientation = center;
+pos = (23,591);
+},
+{
+orientation = center;
+pos = (452,786);
+},
+{
+orientation = center;
+pos = (452,798);
+},
+{
+orientation = center;
+pos = (462,428);
+},
+{
+orientation = center;
+pos = (74,197);
+},
+{
+orientation = center;
+pos = (74,-174);
+},
+);
+id = "31F25340-C351-400F-9C98-C04A412D1947";
+metricValues = (
+{
+over = 8;
+pos = 723;
+},
+{
+over = 12;
+pos = 686;
+},
+{
+over = 12;
+pos = 526;
+},
+{
+over = -12;
+},
+{
+over = 10;
+pos = -182;
+},
+{
+},
+);
+name = Bold;
+stemValues = (
+110,
+101,
+114,
+120,
+128,
+125,
+132,
+);
+userData = {
+GSCornerRadius = 45;
+};
+},
+);
+instances = (
+{
+axesValues = (
+82,
+);
+customParameters = (
+{
+name = panose;
+value = (
+2,
+11,
+5,
+6,
+2,
+2,
+2,
+2,
+11,
+4,
+);
+},
+{
+name = "TTFAutohint options";
+value = "--default-script=latn --windows-compatibility --adjust-subglyphs --composites --no-info --stem-width-mode=sss";
+},
+);
+id = "465145B7-5B6B-4696-8BA6-1E400FE1B19D";
+instanceInterpolations = {
+UUID0 = 1;
+};
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = Regular;
+},
+);
+},
+);
+},
+{
+axesValues = (
+94,
+);
+customParameters = (
+{
+name = panose;
+value = (
+2,
+11,
+6,
+6,
+2,
+2,
+2,
+2,
+11,
+4,
+);
+},
+{
+name = "TTFAutohint options";
+value = "--default-script=latn --windows-compatibility --adjust-subglyphs --composites --no-info --stem-width-mode=sss";
+},
+);
+id = "5B434EE0-BBB3-4E04-B7FC-F85FADBACE5B";
+instanceInterpolations = {
+"31F25340-C351-400F-9C98-C04A412D1947" = 0.31579;
+UUID0 = 0.68421;
+};
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = Medium;
+},
+);
+},
+);
+weightClass = 500;
+},
+{
+axesValues = (
+107,
+);
+customParameters = (
+{
+name = panose;
+value = (
+2,
+11,
+7,
+6,
+2,
+2,
+2,
+2,
+11,
+4,
+);
+},
+{
+name = "TTFAutohint options";
+value = "--default-script=latn --windows-compatibility --adjust-subglyphs --composites --no-info --stem-width-mode=sss";
+},
+);
+id = "BDA3193D-C6A1-4383-8010-A09BC5AA5D19";
+instanceInterpolations = {
+"31F25340-C351-400F-9C98-C04A412D1947" = 0.65789;
+UUID0 = 0.34211;
+};
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = SemiBold;
+},
+);
+},
+);
+weightClass = 600;
+},
+{
+axesValues = (
+120,
+);
+customParameters = (
+{
+name = panose;
+value = (
+2,
+11,
+8,
+6,
+2,
+2,
+2,
+2,
+11,
+4,
+);
+},
+{
+name = "TTFAutohint options";
+value = "--default-script=latn --windows-compatibility --adjust-subglyphs --composites --no-info --stem-width-mode=sss";
+},
+);
+id = "F5678690-6042-4FA8-B986-2240772DCA22";
+instanceInterpolations = {
+"31F25340-C351-400F-9C98-C04A412D1947" = 1;
+};
+isBold = 1;
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = Bold;
+},
+);
+},
+);
+weightClass = 700;
+},
+);
+metrics = (
+{
+type = ascender;
+},
+{
+type = "cap height";
+},
+{
+type = "x-height";
+},
+{
+type = baseline;
+},
+{
+type = descender;
+},
+{
+type = "italic angle";
+},
+);
+properties = (
+{
+key = copyrights;
+values = (
+{
+language = dflt;
+value = "Copyright 2018 The Archivo Narrow Project Authors (https://github.com/Omnibus-Type/ArchivoNarrow) with Reserved Font Name \"Archivo Narrow\".";
+},
+);
+},
+{
+key = descriptions;
+values = (
+{
+language = dflt;
+value = "Archivo Narrow was designed to be used simultaneously in print and digital platforms. The technical and aesthetic characteristics of the font are both crafted for high performance typography.";
+},
+);
+},
+{
+key = designers;
+values = (
+{
+language = dflt;
+value = "Hector Gatti";
+},
+);
+},
+{
+key = designerURL;
+value = "http://www.omnibus-type.com";
+},
+{
+key = familyNames;
+values = (
+{
+language = dflt;
+value = "Archivo Narrow";
+},
+);
+},
+{
+key = licenses;
+values = (
+{
+language = dflt;
+value = "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL";
+},
+);
+},
+{
+key = licenseURL;
+value = "http://scripts.sil.org/OFL";
+},
+{
+key = manufacturers;
+values = (
+{
+language = dflt;
+value = "Omnibus-Type";
+},
+);
+},
+{
+key = manufacturerURL;
+value = "http://www.omnibus-type.com";
+},
+{
+key = trademarks;
+values = (
+{
+language = dflt;
+value = "Archivo is a trademark of Omnibus-Type.";
+},
+);
+},
+{
+key = vendorID;
+value = OMNI;
+},
+);
+settings = {
+colorSpace = "apple-rgb";
+};
+stems = (
+{
+horizontal = 1;
+name = hStem0;
+},
+{
+horizontal = 1;
+name = hStem1;
+},
+{
+horizontal = 1;
+name = hStem2;
+},
+{
+name = vStem0;
+},
+{
+name = vStem1;
+},
+{
+name = vStem2;
+},
+{
+name = vStem3;
+},
+);
+unitsPerEm = 1000;
+versionMajor = 1;
+versionMinor = 10;
+}

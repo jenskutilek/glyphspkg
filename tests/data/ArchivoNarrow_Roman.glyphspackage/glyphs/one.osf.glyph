@@ -1,0 +1,75 @@
+{
+glyphname = one.osf;
+kernLeft = one;
+kernRight = one;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(423,0,l),
+(423,71,l),
+(290,71,l),
+(290,597,l),
+(255,597,l),
+(194,561,o),
+(107,537,o),
+(62,532,c),
+(62,479,l),
+(208,479,l),
+(208,71,l),
+(63,71,l),
+(63,0,l),
+);
+},
+);
+userData = {
+RMXScaler = {
+adjustSpace = 20;
+height = 87;
+width = 90;
+};
+};
+width = 456;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(431,0,l),
+(431,96,l),
+(306,96,l),
+(306,597,l),
+(248,597,l),
+(189,561,o),
+(103,534,o),
+(53,529,c),
+(53,451,l),
+(191,451,l),
+(191,96,l),
+(54,96,l),
+(54,0,l),
+);
+},
+);
+userData = {
+RMXScaler = {
+adjustSpace = 20;
+height = 87;
+weight = -5;
+width = 90;
+};
+};
+width = 456;
+},
+);
+userData = {
+RMXScaler = {
+source = one;
+};
+};
+}

@@ -1,0 +1,44 @@
+{
+glyphname = apostrophemod;
+kernLeft = apostrophemod;
+kernRight = apostrophemod;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(52,526,l),
+(100,641,l),
+(100,723,l),
+(0,723,l),
+(0,632,l),
+(40,632,l),
+(0,526,l),
+);
+},
+);
+width = 100;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(72,496,l),
+(138,620,l),
+(138,723,l),
+(0,723,l),
+(0,608,l),
+(55,608,l),
+(0,496,l),
+);
+},
+);
+width = 138;
+},
+);
+unicode = 700;
+}

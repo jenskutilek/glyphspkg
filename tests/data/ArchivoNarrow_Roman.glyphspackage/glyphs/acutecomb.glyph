@@ -1,0 +1,60 @@
+{
+glyphname = acutecomb;
+kernLeft = acutecomb;
+kernRight = acutecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (58,526);
+},
+{
+name = top;
+pos = (58,723);
+},
+);
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(69,591,l),
+(177,720,l),
+(176,723,l),
+(86,723,l),
+(0,591,l),
+);
+},
+);
+width = 177;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (69,526);
+},
+{
+name = top;
+pos = (69,723);
+},
+);
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+closed = 1;
+nodes = (
+(99,591,l),
+(207,720,l),
+(206,723,l),
+(86,723,l),
+(0,591,l),
+);
+},
+);
+width = 207;
+},
+);
+unicode = 769;
+}

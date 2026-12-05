@@ -1,0 +1,13 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem latn TRK;
+languagesystem latn AZE;
+languagesystem latn GUA;
+languagesystem latn CRT;
+languagesystem latn NLD;
+languagesystem latn TAT;
+languagesystem latn CAT;
+languagesystem latn KAZ;
+languagesystem latn MOL;
+languagesystem latn ROM;
+languagesystem latn PLK;

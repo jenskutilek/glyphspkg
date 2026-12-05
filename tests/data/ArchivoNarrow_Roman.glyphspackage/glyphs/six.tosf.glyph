@@ -1,0 +1,27 @@
+{
+glyphname = six.tosf;
+kernLeft = six.osf;
+kernRight = six;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+pos = (2,0);
+ref = six.osf;
+},
+);
+width = 456;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+pos = (3,0);
+ref = six.osf;
+},
+);
+width = 456;
+},
+);
+}

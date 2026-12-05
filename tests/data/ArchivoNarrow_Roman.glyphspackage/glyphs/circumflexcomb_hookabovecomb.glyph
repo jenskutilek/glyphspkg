@@ -1,0 +1,33 @@
+{
+glyphname = circumflexcomb_hookabovecomb;
+kernLeft = circumflexcomb;
+kernRight = circumflexcomb;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+ref = circumflexcomb;
+},
+{
+pos = (57,167);
+ref = hookabovecomb;
+},
+);
+width = 249;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = circumflexcomb;
+},
+{
+pos = (65,167);
+ref = hookabovecomb;
+},
+);
+width = 269;
+},
+);
+}

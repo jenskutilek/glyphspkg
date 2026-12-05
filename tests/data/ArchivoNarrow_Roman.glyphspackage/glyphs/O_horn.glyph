@@ -1,0 +1,34 @@
+{
+glyphname = Ohorn;
+kernLeft = O;
+kernRight = O;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+ref = O;
+},
+{
+pos = (398,160);
+ref = horncomb.case;
+},
+);
+width = 638;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (408,160);
+ref = horncomb.case;
+},
+);
+width = 638;
+},
+);
+unicode = 416;
+}

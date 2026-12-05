@@ -1,0 +1,34 @@
+{
+glyphname = Nj;
+kernLeft = N;
+kernRight = j;
+layers = (
+{
+layerId = UUID0;
+shapes = (
+{
+ref = N;
+},
+{
+pos = (592,0);
+ref = j;
+},
+);
+width = 774;
+},
+{
+layerId = "31F25340-C351-400F-9C98-C04A412D1947";
+shapes = (
+{
+ref = N;
+},
+{
+pos = (592,0);
+ref = j;
+},
+);
+width = 820;
+},
+);
+unicode = 459;
+}
