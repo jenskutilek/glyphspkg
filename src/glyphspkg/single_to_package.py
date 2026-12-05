@@ -51,6 +51,12 @@ def single_to_package(input_path: "Path", output_path: "Path | None" = None) -> 
                     if class_content is not None:
                         with open(class_file_path, "w", encoding="utf-8") as f:
                             f.write(class_content)
+        if "note" in glyphs_file:
+            note = glyphs_file["note"]
+            if note is not None:
+                with open(output_file_path / "note.md", "w", encoding="utf-8") as f:
+                    f.write(note)
+            del glyphs_file["note"]
 
     # Make the directory structure
     (output_file_path / "glyphs").mkdir(parents=True)

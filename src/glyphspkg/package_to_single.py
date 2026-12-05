@@ -25,6 +25,10 @@ def package_to_single(input_path: "Path", output_path: "Path | None" = None) -> 
         )
         raise TypeError
 
+    note = convert_note(input_path)
+    if note is not None:
+        glyphs_file["note"] = note
+
     # Glyph order, is used to read individual glyphs files
     glyph_order = convert_order(input_path)
 
@@ -77,6 +81,15 @@ def package_to_single(input_path: "Path", output_path: "Path | None" = None) -> 
 
 def convert_fontinfo(input_path: "Path") -> dict[Any, Any] | list[Any]:
     return parse_plist_from_path(input_path / "fontinfo.plist")
+
+
+def convert_note(input_path: "Path") -> str | None:
+    note_path = input_path / "note.md"
+    note = None
+    if note_path.is_file():
+        with open(note_path, "r", encoding="utf-8") as f:
+            note = f.read()
+    return note
 
 
 def convert_order(input_path: "Path") -> dict[Any, Any] | list[Any]:
