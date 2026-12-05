@@ -44,10 +44,11 @@ def single_to_package(input_path: "Path", output_path: "Path | None" = None) -> 
                 if "code" in ot_class:
                     class_file_name = unique_feature_file_name(key, ot_class, existing)
                     class_file_path = output_file_path / "features" / class_file_name
-                    class_content = ot_class["code"]
+                    class_content = ot_class.get("code")
                     ot_class["file"] = class_file_name
-                    del ot_class["code"]
-                    if class_content.strip():
+                    if "code" in ot_class:
+                        del ot_class["code"]
+                    if class_content is not None:
                         with open(class_file_path, "w", encoding="utf-8") as f:
                             f.write(class_content)
 
