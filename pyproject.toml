@@ -1,6 +1,6 @@
 [project]
 name = "glyphspkg"
-version = "0.3.0"
+version = "0.3.1"
 description = "Converter from .glyphspackage to .glyphs files and vice versa."
 keywords = ["fonttools", "glyphsLib"]
 
