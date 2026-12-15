@@ -32,7 +32,7 @@ reservedFileNames += "LPT1 LPT2 LPT3 COM2 COM3 COM4".lower().split(" ")
 maxFileNameLength = 255
 
 if TYPE_CHECKING:
-    from collections.abc import Collection
+    from collections.abc import Container
 
 logger = logging.getLogger(__name__)
 
@@ -43,7 +43,7 @@ class NameTranslationError(Exception):
 
 def userNameToFileName(
     userName: str,
-    existing: "Collection[str] | None" = None,
+    existing: "Container[str]" = (),
     prefix: str = "",
     suffix: str = "",
 ) -> str:
@@ -52,7 +52,7 @@ def userNameToFileName(
 
     Args:
         userName (str): The input file name.
-        existing (Collection[str] | None, optional): A case-insensitive list of all existing file names. Defaults to None.
+        existing (Container[str], optional): A case-insensitive list of all existing file names. Defaults to an empty tuple.
         prefix (str, optional): Prefix to be prepended to the file name. Defaults to "".
         suffix (str, optional): Suffix to be appended to the file name. Defaults to "".
 
@@ -106,7 +106,7 @@ def userNameToFileName(
 
 def handleClash1(
     userName: str,
-    existing: "Collection[str] | None" = None,
+    existing: "Container[str]" = (),
     prefix: str = "",
     suffix: str = "",
 ) -> str:
@@ -115,7 +115,7 @@ def handleClash1(
 
     Args:
         userName (str): _description_
-        existing (Collection[str] | None, optional): A case-insensitive list of all existing file names. Defaults to None.
+        existing (Container[str], optional): A case-insensitive list of all existing file names. Defaults to an empty tuple.
         prefix (str, optional): Prefix to be prepended to the file name. Defaults to "".
         suffix (str, optional): Suffix to be appended to the file name. Defaults to "".
 
@@ -153,13 +153,13 @@ def handleClash1(
 
 
 def handleClash2(
-    existing: "Collection[str] | None" = None, prefix: str = "", suffix: str = ""
+    existing: "Container[str]" = (), prefix: str = "", suffix: str = ""
 ) -> str:
     """
     Handle file name clashes, variant 2.
 
     Args:
-        existing (Collection[str] | None, optional): A case-insensitive list of all existing file names. Defaults to None.
+        existing (Container[str], optional): A case-insensitive list of all existing file names. Defaults to an empty tuple.
         prefix (str, optional): Prefix to be prepended to the file name. Defaults to "".
         suffix (str, optional): Suffix to be appended to the file name. Defaults to "".
 
