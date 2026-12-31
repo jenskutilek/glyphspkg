@@ -47,12 +47,9 @@ def main() -> None:
     else:
         output_path = Path(arguments.output_path)
         if not output_path.is_dir() and len(arguments.glyphsfile) > 1:
-            print(
-                "ERROR: If you specify a full output file path, you must only "
-                "supply one input file path, or else the output file will be "
-                "overwritten with each input file."
+            parser.error(
+                "With multiple input files, --output must be an existing directory."
             )
-            return
 
     for inp in arguments.glyphsfile:
         input_path = Path(inp)
